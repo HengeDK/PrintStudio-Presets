@@ -40,7 +40,7 @@ from pathlib import Path
 
 VENDOR_ID = "Snapmaker"
 VENDOR_NAME = "Snapmaker"
-VENDOR_VERSION = "1.0.1"
+VENDOR_VERSION = "1.0.2"
 NOZZLES = ["0.2", "0.4", "0.6", "0.8"]
 SHEET_ID = "snapmaker"
 META_SKIP = {
@@ -559,20 +559,24 @@ def convert(args: argparse.Namespace) -> int:
         }
     )
 
+    # One hardware printer definition per legacy printer preset (model + nozzle). PrintStudio
+    # derives the short name shown in the Add Printer overview from this hardware name, so it
+    # must contain the nozzle size; otherwise all four nozzles of a model look identical.
     for model, info in model_info.items():
-        printer_doc = {
-            "kind": "printer",
-            "technology": "FFF",
-            "name": model,
-            "id": info["slug"],
-            "model": {"base_model": model, "model": model},
-            "tool_count": info["tool_count"],
-        }
-        if info["tool_count"] > 1:
-            printer_doc["features"] = {"multi_extruder": {"default": True}}
-        if info["visual"]:
-            printer_doc["visual"] = dict(info["visual"])
-        vendor_docs.append(printer_doc)
+        for variant in info["variants"]:
+            printer_doc = {
+                "kind": "printer",
+                "technology": "FFF",
+                "name": printer_section_name(model, variant),
+                "id": f'{info["slug"]}_{variant.replace(".", "")}',
+                "model": {"base_model": model, "model": model},
+                "tool_count": info["tool_count"],
+            }
+            if info["tool_count"] > 1:
+                printer_doc["features"] = {"multi_extruder": {"default": True}}
+            if info["visual"]:
+                printer_doc["visual"] = dict(info["visual"])
+            vendor_docs.append(printer_doc)
 
     for nozzle in NOZZLES:
         vendor_docs.append(
@@ -601,7 +605,7 @@ def convert(args: argparse.Namespace) -> int:
                     "kind": "printer_config",
                     "id": f'{info["slug"]}_{variant.replace(".", "")}',
                     "name": printer_section_name(model, variant),
-                    "printer": info["slug"],
+                    "printer": f'{info["slug"]}_{variant.replace(".", "")}',
                     "legacy_printer_model": [model],
                     "tool_count": info["tool_count"],
                     "tools": [{"tool": variant}],
@@ -766,7 +770,7 @@ def main() -> int:
         default=r"E:\PrintStudio_Super\resources\profiles\bundled\Snapmaker",
     )
     parser.add_argument("--source-root", default=r"E:\PrintStudio\source")
-    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.1")
+    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.2")
     parser.add_argument("--verbose", action="store_true")
     return convert(parser.parse_args())
 
