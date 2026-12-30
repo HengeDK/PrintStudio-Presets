@@ -1,0 +1,8 @@
+{
+    "name": "PrintStudio Presets",
+    "description": "Printers and presets from other vendors, maintained by PrintStudio",
+    "visibility": "",
+    "id": "printstudio-presets",
+    "url": "https://raw.githubusercontent.com/HengeDK/PrintStudio-Presets/main/",
+    "index_url": "https://raw.githubusercontent.com/HengeDK/PrintStudio-Presets/main/vendor_indices.zip"
+}
