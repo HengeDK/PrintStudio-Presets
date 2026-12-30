@@ -62,7 +62,7 @@ raw.githubusercontent.com.
 
 ## Included vendors
 
-- **Snapmaker 1.0.0** — 19 printer models (J1, A250/A350 kits, Artisan, U1), 76 printer
+- **Snapmaker 1.0.1** — 19 printer models (J1, A250/A350 kits, Artisan, U1), 76 printer
   configurations, 86 print presets, 76 tool_print presets and 14 filament presets, converted
   from `E:\PrintStudio_Super\resources\profiles\bundled\Snapmaker.ini` (SuperSlicer/Orca INI
   format, Orca-derived Snapmaker profiles by macdylan) plus the bundled Snapmaker U1 assets.

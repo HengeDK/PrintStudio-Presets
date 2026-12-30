@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """Convert the legacy Snapmaker.ini (SuperSlicer/Orca style) into a PrintStudio 3 vendor bundle.
 
 Usage (defaults match the build machine):
@@ -6,7 +6,7 @@ Usage (defaults match the build machine):
         --ini "E:\\PrintStudio_Super\\resources\\profiles\\bundled\\Snapmaker.ini" ^
         --assets-dir "E:\\PrintStudio_Super\\resources\\profiles\\bundled\\Snapmaker" ^
         --source-root "E:\\PrintStudio\\source" ^
-        --out "vendors\\Snapmaker\\1.0.0"
+        --out "vendors\\\\Snapmaker\\\\1.0.1"
 
 What it does:
   * Parses the INI profiles and resolves `inherits` chains for printer/print/filament presets.
@@ -40,7 +40,7 @@ from pathlib import Path
 
 VENDOR_ID = "Snapmaker"
 VENDOR_NAME = "Snapmaker"
-VENDOR_VERSION = "1.0.0"
+VENDOR_VERSION = "1.0.1"
 NOZZLES = ["0.2", "0.4", "0.6", "0.8"]
 SHEET_ID = "snapmaker"
 META_SKIP = {
@@ -766,7 +766,7 @@ def main() -> int:
         default=r"E:\PrintStudio_Super\resources\profiles\bundled\Snapmaker",
     )
     parser.add_argument("--source-root", default=r"E:\PrintStudio\source")
-    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.0")
+    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.1")
     parser.add_argument("--verbose", action="store_true")
     return convert(parser.parse_args())
 
