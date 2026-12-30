@@ -41,14 +41,30 @@ def sha256_file(path: Path) -> str:
 
 
 def read_vendor_header(vendor_yaml: Path) -> tuple[str | None, str | None]:
-    """Read the top-level id and version from vendor.yaml without a YAML dependency."""
+    """Read the top-level id and version from the `kind: vendor` document.
+
+    vendor.yaml is a multi-document YAML file (vendor, printer, tool, sheet,
+    printer_config documents), so only the vendor document must be inspected.
+    """
     vendor_id = None
     version = None
-    for line in vendor_yaml.read_text(encoding="utf-8").splitlines():
-        if line.startswith("id:"):
-            vendor_id = line.split(":", 1)[1].strip().strip("'\"")
-        elif line.startswith("version:"):
-            version = line.split(":", 1)[1].strip().strip("'\"")
+    text = vendor_yaml.read_text(encoding="utf-8")
+    for document in re.split(r"(?m)^---\s*$", text):
+        lines = document.splitlines()
+        kind = None
+        doc_id = None
+        doc_version = None
+        for line in lines:
+            if line.startswith("kind:"):
+                kind = line.split(":", 1)[1].strip().strip("'\"")
+            elif line.startswith("id:"):
+                doc_id = line.split(":", 1)[1].strip().strip("'\"")
+            elif line.startswith("version:"):
+                doc_version = line.split(":", 1)[1].strip().strip("'\"")
+        if kind == "vendor":
+            vendor_id = doc_id
+            version = doc_version
+            break
     return vendor_id, version
 
 

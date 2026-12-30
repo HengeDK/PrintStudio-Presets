@@ -1,0 +1,34 @@
+[
+    {
+        "filename": "assets/Snapmaker U1_bed.stl",
+        "filehash": "954C6D156CE3B08FF5B1CDDCDF37596C3E8121CABEB18A450A206CDFB61DDA68"
+    },
+    {
+        "filename": "assets/Snapmaker U1_cover.png",
+        "filehash": "80180B4F46225D03A3E3D1C840FCE3906892EE217DD90FAF8EE4AEDCFC25C412"
+    },
+    {
+        "filename": "assets/Snapmaker U1_texture.svg",
+        "filehash": "E6179A0E28C48C12BA5713314C9B6AEC69E5FA4F43C010584092FF72C38280A3"
+    },
+    {
+        "filename": "preset-filament-snapmaker.yaml",
+        "filehash": "877DD1C98EDA04600A95FC6D00B39929C2042048F1DADECE7E2C6890E516D506"
+    },
+    {
+        "filename": "preset-print-snapmaker.yaml",
+        "filehash": "8DFCEDF558E46B7DFB83DF4F25086AA3D7C24521ED06C1DD4512099BB1DCAB14"
+    },
+    {
+        "filename": "preset-printer-snapmaker.yaml",
+        "filehash": "52977FFBF6F78DAC00107B2F35C012EAEEFD6C3F927C5211DCA7F10A294AED03"
+    },
+    {
+        "filename": "preset-tool-snapmaker.yaml",
+        "filehash": "D1AEC27D97AA3320059989A8187795FBD676B157CF0B681A875B1DC5F413277A"
+    },
+    {
+        "filename": "vendor.yaml",
+        "filehash": "AB90A1E497192FFE64CFA5639DB0DB5FB37893FCEC4BB905543B49FDAD8F1BA8"
+    }
+]

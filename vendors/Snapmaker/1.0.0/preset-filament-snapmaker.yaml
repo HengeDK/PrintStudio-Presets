@@ -1,0 +1,377 @@
+kind: "filament"
+id: "Generic PLA @U1 0.2 nozzle"
+name: "Generic PLA @U1 0.2 nozzle"
+condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.2)"
+values:
+  bed_temperature: 65
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cost: 20.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 1.6
+  filament_minimal_purge_on_wipe_tower: 15.0
+  filament_type: "PLA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 65
+  first_layer_temperature: 220
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 8
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 220
+---
+kind: "filament"
+id: "Generic PETG @U1 0.2 nozzle"
+name: "Generic PETG @U1 0.2 nozzle"
+condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.2)"
+values:
+  bed_temperature: 80
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.95
+  fan_below_layer_time: 30
+  filament_cost: 30.0
+  filament_density: 1.27
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 1.0
+  filament_minimal_purge_on_wipe_tower: 15.0
+  filament_type: "PETG"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 80
+  first_layer_temperature: 255
+  full_fan_speed_layer: 3
+  max_fan_speed: 90
+  min_fan_speed: 40
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 12
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 255
+---
+kind: "filament"
+id: "Generic PLA @U1 0.4 nozzle"
+name: "Generic PLA @U1 0.4 nozzle"
+condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.4)"
+values:
+  bed_temperature: 65
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cost: 20.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 12.0
+  filament_minimal_purge_on_wipe_tower: 15.0
+  filament_type: "PLA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 65
+  first_layer_temperature: 220
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 8
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 220
+---
+kind: "filament"
+id: "Generic PETG @U1 0.4 nozzle"
+name: "Generic PETG @U1 0.4 nozzle"
+condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.4)"
+values:
+  bed_temperature: 80
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.95
+  fan_below_layer_time: 30
+  filament_cost: 30.0
+  filament_density: 1.27
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 12.0
+  filament_minimal_purge_on_wipe_tower: 15.0
+  filament_type: "PETG"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 80
+  first_layer_temperature: 255
+  full_fan_speed_layer: 3
+  max_fan_speed: 90
+  min_fan_speed: 40
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 12
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 255
+---
+kind: "filament"
+id: "Generic PLA @U1 0.6 nozzle"
+name: "Generic PLA @U1 0.6 nozzle"
+condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.6)"
+values:
+  bed_temperature: 65
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cost: 20.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 12.0
+  filament_minimal_purge_on_wipe_tower: 15.0
+  filament_type: "PLA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 65
+  first_layer_temperature: 220
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 8
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 220
+---
+kind: "filament"
+id: "Generic PETG @U1 0.6 nozzle"
+name: "Generic PETG @U1 0.6 nozzle"
+condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.6)"
+values:
+  bed_temperature: 80
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.95
+  fan_below_layer_time: 30
+  filament_cost: 30.0
+  filament_density: 1.27
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 12.0
+  filament_minimal_purge_on_wipe_tower: 15.0
+  filament_type: "PETG"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 80
+  first_layer_temperature: 255
+  full_fan_speed_layer: 3
+  max_fan_speed: 90
+  min_fan_speed: 40
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 12
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 255
+---
+kind: "filament"
+id: "Generic PLA @U1 0.8 nozzle"
+name: "Generic PLA @U1 0.8 nozzle"
+condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.8)"
+values:
+  bed_temperature: 65
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cost: 20.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 12.0
+  filament_minimal_purge_on_wipe_tower: 15.0
+  filament_type: "PLA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 65
+  first_layer_temperature: 220
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 8
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 220
+---
+kind: "filament"
+id: "Generic PETG @U1 0.8 nozzle"
+name: "Generic PETG @U1 0.8 nozzle"
+condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.8)"
+values:
+  bed_temperature: 80
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.95
+  fan_below_layer_time: 30
+  filament_cost: 30.0
+  filament_density: 1.27
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 12.0
+  filament_minimal_purge_on_wipe_tower: 15.0
+  filament_type: "PETG"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 80
+  first_layer_temperature: 255
+  full_fan_speed_layer: 3
+  max_fan_speed: 90
+  min_fan_speed: 40
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 12
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 255
+---
+kind: "filament"
+id: "Bambu Lab PLA Basic @Snapmaker U1"
+name: "Bambu Lab PLA Basic @Snapmaker U1"
+condition: "printer.model == \"Snapmaker U1\""
+values:
+  bed_temperature: 75
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cost: 189.0
+  filament_density: 1.26
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 21.0
+  filament_minimal_purge_on_wipe_tower: 45.0
+  filament_type: "PLA"
+  filament_vendor: "Bambu Lab"
+  first_layer_bed_temperature: 75
+  first_layer_temperature: 220
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 4
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 220
+---
+kind: "filament"
+id: "Bambu Lab PLA Matte @Snapmaker U1"
+name: "Bambu Lab PLA Matte @Snapmaker U1"
+condition: "printer.model == \"Snapmaker U1\""
+values:
+  bed_temperature: 75
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cost: 189.0
+  filament_density: 1.32
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 15.0
+  filament_minimal_purge_on_wipe_tower: 45.0
+  filament_type: "PLA"
+  filament_vendor: "Bambu Lab"
+  first_layer_bed_temperature: 75
+  first_layer_temperature: 220
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 4
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 220
+---
+kind: "filament"
+id: "Bambu Lab PETG Basic @Snapmaker U1"
+name: "Bambu Lab PETG Basic @Snapmaker U1"
+condition: "printer.model == \"Snapmaker U1\""
+values:
+  bed_temperature: 80
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.95
+  fan_below_layer_time: 30
+  filament_cost: 13.99
+  filament_density: 1.25
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 12.0
+  filament_minimal_purge_on_wipe_tower: 45.0
+  filament_type: "PETG"
+  filament_vendor: "Bambu Lab"
+  first_layer_bed_temperature: 80
+  first_layer_temperature: 245
+  full_fan_speed_layer: 3
+  max_fan_speed: 40
+  min_fan_speed: 10
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 12
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 255
+---
+kind: "filament"
+id: "Bambu Lab PETG HF @Snapmaker U1"
+name: "Bambu Lab PETG HF @Snapmaker U1"
+condition: "printer.model == \"Snapmaker U1\""
+values:
+  bed_temperature: 80
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.95
+  fan_below_layer_time: 30
+  filament_cost: 15.99
+  filament_density: 1.28
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 21.0
+  filament_minimal_purge_on_wipe_tower: 45.0
+  filament_type: "PETG"
+  filament_vendor: "Bambu Lab"
+  first_layer_bed_temperature: 80
+  first_layer_temperature: 230
+  full_fan_speed_layer: 3
+  max_fan_speed: 40
+  min_fan_speed: 10
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 10
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 245
+---
+kind: "filament"
+id: "Generic PLA @Snapmaker"
+name: "Generic PLA @Snapmaker"
+condition: "printer.model != \"Snapmaker U1\""
+values:
+  bed_temperature: 65
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cost: 20.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 12.0
+  filament_minimal_purge_on_wipe_tower: 15.0
+  filament_type: "PLA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 65
+  first_layer_temperature: 220
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 8
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 220
+---
+kind: "filament"
+id: "Generic PETG @Snapmaker"
+name: "Generic PETG @Snapmaker"
+condition: "printer.model != \"Snapmaker U1\""
+values:
+  bed_temperature: 80
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; Filament end gcode\n"
+  extrusion_multiplier: 0.95
+  fan_below_layer_time: 30
+  filament_cost: 30.0
+  filament_density: 1.27
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 12.0
+  filament_minimal_purge_on_wipe_tower: 15.0
+  filament_type: "PETG"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 80
+  first_layer_temperature: 255
+  full_fan_speed_layer: 3
+  max_fan_speed: 90
+  min_fan_speed: 40
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 12
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 255

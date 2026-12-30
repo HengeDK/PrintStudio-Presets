@@ -1,0 +1,742 @@
+#!/usr/bin/env python3
+"""Convert the legacy Snapmaker.ini (SuperSlicer/Orca style) into a PrintStudio 3 vendor bundle.
+
+Usage (defaults match the build machine):
+    C:\\Python313\\python.exe tools\\import_snapmaker.py ^
+        --ini "E:\\PrintStudio_Super\\resources\\profiles\\bundled\\Snapmaker.ini" ^
+        --assets-dir "E:\\PrintStudio_Super\\resources\\profiles\\bundled\\Snapmaker" ^
+        --source-root "E:\\PrintStudio\\source" ^
+        --out "vendors\\Snapmaker\\1.0.0"
+
+What it does:
+  * Parses the INI profiles and resolves `inherits` chains for printer/print/filament presets.
+  * Splits the old config into the PrintStudio 3 boxes:
+      - printer   -> kind: printer  preset values (Printer location)
+      - print     -> kind: print    preset values (Print location)
+      - printer's Print-located retract/nozzle settings -> kind: tool_print presets
+        conditioned on printer.model + tool.nozzle_diameter
+      - filament  -> kind: filament preset values (Filament location)
+  * Translates legacy `compatible_printers` / `compatible_printers_condition` into the new
+    expression conditions (`printer.model`, `tool.nozzle_diameter`).
+  * Emits vendor.yaml with one hardware `kind: printer` per legacy printer model, the four
+    nozzle `kind: tool`s, a `kind: sheet`, and one `kind: printer_config` per legacy
+    printer + nozzle preset.
+  * Copies the printer assets that exist next to the INI (currently Snapmaker U1 only).
+
+The config item names, locations and value types are read directly from the PrintStudio
+domain sources (ConfigCommon.cpp / ConfigDefsFDM.cpp), so unsupported legacy keys are
+skipped instead of producing a bundle that fails to load.
+"""
+
+from __future__ import annotations
+
+import argparse
+import configparser
+import json
+import re
+import shutil
+from collections import defaultdict
+from pathlib import Path
+
+VENDOR_ID = "Snapmaker"
+VENDOR_NAME = "Snapmaker"
+VENDOR_VERSION = "1.0.0"
+NOZZLES = ["0.2", "0.4", "0.6", "0.8"]
+SHEET_ID = "snapmaker"
+META_SKIP = {
+    "inherits",
+    "name",
+    "default_print_profile",
+    "default_filament_profile",
+    "printer_settings_id",
+    "printer_variant",
+    "compatible_printers",
+    "compatible_printers_condition",
+    "compatible_prints",
+    "compatible_prints_condition",
+}
+
+
+# --------------------------------------------------------------------------- YAML output
+
+
+def yaml_scalar(value) -> str:
+    if isinstance(value, bool):
+        return "true" if value else "false"
+    if isinstance(value, int):
+        return str(value)
+    if isinstance(value, float):
+        return repr(value)
+    if isinstance(value, str):
+        return json.dumps(value, ensure_ascii=False)
+    raise TypeError(f"Unsupported scalar: {value!r}")
+
+
+def yaml_key(key: str) -> str:
+    if re.match(r"^[A-Za-z_][A-Za-z0-9_]*$", key):
+        return key
+    return json.dumps(key, ensure_ascii=False)
+
+
+def emit_yaml(value, indent: int = 0) -> list[str]:
+    pad = " " * indent
+    if isinstance(value, dict):
+        if not value:
+            return [pad + "{}"]
+        lines = []
+        for key, item in value.items():
+            if isinstance(item, dict):
+                if not item:
+                    lines.append(f"{pad}{yaml_key(key)}: {{}}")
+                else:
+                    lines.append(f"{pad}{yaml_key(key)}:")
+                    lines.extend(emit_yaml(item, indent + 2))
+            elif isinstance(item, list) and item and any(isinstance(x, (dict, list)) for x in item):
+                lines.append(f"{pad}{yaml_key(key)}:")
+                lines.extend(emit_yaml(item, indent + 2))
+            else:
+                lines.append(f"{pad}{yaml_key(key)}: {emit_inline(item)}")
+        return lines
+    if isinstance(value, list):
+        if not value:
+            return [pad + "[]"]
+        if all(not isinstance(x, (dict, list)) for x in value):
+            if len(value) <= 16:
+                return [pad + emit_inline(value)]
+            return [pad + "- " + yaml_scalar(x) for x in value]
+        lines = []
+        for item in value:
+            if isinstance(item, dict) and item:
+                first = True
+                for key, val in item.items():
+                    prefix = f"{pad}- " if first else f"{pad}  "
+                    first = False
+                    if isinstance(val, (dict, list)) and val:
+                        lines.append(f"{prefix}{yaml_key(key)}:")
+                        lines.extend(emit_yaml(val, indent + 4))
+                    else:
+                        lines.append(f"{prefix}{yaml_key(key)}: {emit_inline(val)}")
+            else:
+                lines.append(f"{pad}- {emit_inline(item)}")
+        return lines
+    return [pad + yaml_scalar(value)]
+
+
+def emit_inline(value) -> str:
+    if isinstance(value, list):
+        return "[" + ", ".join(emit_inline(x) for x in value) + "]"
+    if isinstance(value, dict):
+        return "{" + ", ".join(f"{yaml_key(k)}: {emit_inline(v)}" for k, v in value.items()) + "}"
+    return yaml_scalar(value)
+
+
+def write_documents(path: Path, documents: list[dict]) -> None:
+    chunks = ["\n".join(emit_yaml(doc)) for doc in documents]
+    path.write_text("\n---\n".join(chunks) + "\n", encoding="utf-8", newline="\n")
+
+
+# --------------------------------------------------------------------------- INI parsing
+
+
+def unescape_c_style(value: str) -> str:
+    out = []
+    i = 0
+    while i < len(value):
+        c = value[i]
+        if c == "\\" and i + 1 < len(value):
+            nxt = value[i + 1]
+            i += 2
+            if nxt == "n":
+                out.append("\n")
+            elif nxt == "r":
+                out.append("\r")
+            elif nxt == "t":
+                out.append("\t")
+            else:
+                out.append(nxt)
+        else:
+            out.append(c)
+            i += 1
+    return "".join(out)
+
+
+class LegacyIni:
+    def __init__(self, path: Path):
+        self.cp = configparser.ConfigParser(interpolation=None, strict=False)
+        self.cp.optionxform = str
+        with path.open(encoding="utf-8-sig") as handle:
+            self.cp.read_file(handle)
+
+    def has(self, kind: str, name: str) -> bool:
+        return f"{kind}:{name}" in self.cp
+
+    def resolve(self, kind: str, name: str) -> dict[str, str]:
+        """Resolve `inherits`; child values win over inherited ones. Values are unescaped."""
+        values: dict[str, str] = {}
+        current: str | None = name
+        seen: set[str] = set()
+        while current and current not in seen:
+            seen.add(current)
+            section = f"{kind}:{current}"
+            if section not in self.cp:
+                break
+            data = dict(self.cp[section])
+            for key, value in data.items():
+                if key == "inherits":
+                    continue
+                if key not in values:
+                    values[key] = unescape_c_style(value)
+            current = data.get("inherits", "").strip() or None
+        return values
+
+    def sections(self, kind: str, concrete_only: bool = True):
+        prefix = f"{kind}:"
+        for section in self.cp.sections():
+            if not section.startswith(prefix):
+                continue
+            name = section[len(prefix):]
+            if concrete_only and name.startswith("*"):
+                continue
+            yield name
+
+
+# --------------------------------------------------------------------------- Config defs
+
+
+def load_config_defs(source_root: Path) -> dict[str, dict[str, str]]:
+    """Read FFF config item definitions: name -> {type, loc}. FDM definitions win over common."""
+    domain_dir = source_root / "src" / "slic3r-domain" / "src" / "Slic3r" / "Domain"
+    defs: dict[str, dict[str, str]] = {}
+
+    def norm_location(raw: str | None) -> str:
+        if not raw:
+            return "?"
+        for prefix in ("FDMConfigLocation::", "SLAConfigLocation::"):
+            if raw.startswith(prefix):
+                raw = raw[len(prefix):]
+        return {"printer": "Printer", "print": "Print", "filament": "Filament", "tool": "Tool"}.get(
+            raw, raw
+        )
+
+    for filename in ("ConfigCommon.cpp", "ConfigDefsFDM.cpp"):
+        text = (domain_dir / filename).read_text(encoding="utf-8", errors="replace")
+        for part in re.split(r"(?=defs\.add\()", text)[1:]:
+            match = re.match(r'defs\.add\(\s*"([^"]+)"\s*,\s*typeid\(([^)]+)\)\s*\)', part)
+            if not match:
+                continue
+            name, type_name = match.group(1), match.group(2).strip()
+            body = part[:4000]
+            locations = re.findall(r"def->location\s*=\s*([A-Za-z_:]+)\s*;", body)
+            defs[name] = {
+                "type": type_name,
+                "loc": norm_location(locations[-1] if locations else None),
+            }
+    if not defs:
+        raise RuntimeError(f"No config definitions found under {domain_dir}")
+    return defs
+
+
+# --------------------------------------------------------------------------- Value conversion
+
+
+def split_list(text: str) -> list[str]:
+    return [item.strip() for item in text.split(",")]
+
+
+def as_bool(text: str) -> bool:
+    t = text.strip().lower()
+    if t in ("1", "true", "yes", "on"):
+        return True
+    if t in ("0", "false", "no", "off"):
+        return False
+    raise ValueError(f"not a bool: {text!r}")
+
+
+def as_double(text: str) -> float:
+    t = text.strip()
+    if t.endswith("%"):
+        t = t[:-1].strip()
+    return float(t)
+
+
+def as_int(text: str) -> int:
+    return int(round(as_double(text)))
+
+
+def as_percentage(text: str) -> str:
+    t = text.strip()
+    number = t[:-1].strip() if t.endswith("%") else t
+    value = float(number)
+    # Keep percentages as "<number>%" (the YAML PresetValue parser requires the percent sign).
+    if value == int(value):
+        return f"{int(value)}%"
+    return f"{value:g}%"
+
+
+def as_vec2d(text: str) -> str:
+    t = text.strip()
+    if "x" not in t and "," in t:
+        x, y = split_list(t)[:2]
+        t = f"{x}x{y}"
+    return t
+
+
+def convert_scalar(text: str, type_name: str):
+    if type_name in ("double", "int", "bool", "std::optional<int>", "Percentage", "FloatOrPercentage") and "," in text:
+        # Legacy INI stores per-extruder values as comma-separated lists even for items that
+        # PrintStudio 3 models as one value per tool. Identical values collapse to one scalar.
+        parts = split_list(text)
+        converted = [convert_scalar(part, type_name) for part in parts]
+        if all(value == converted[0] for value in converted):
+            return converted[0]
+        raise ValueError(f"per-tool values differ: {text!r}")
+    if type_name == "double":
+        return as_double(text)
+    if type_name == "int":
+        return as_int(text)
+    if type_name == "bool":
+        return as_bool(text)
+    if type_name == "std::optional<int>":
+        return None if text.strip() in ("", "nil", "none") else as_int(text)
+    if type_name == "Percentage":
+        return as_percentage(text)
+    if type_name == "FloatOrPercentage":
+        return as_percentage(text) if text.strip().endswith("%") else as_double(text)
+    if type_name == "Vec2d":
+        return as_vec2d(text)
+    if type_name in ("std::string", "EnumWrapper"):
+        return text
+    raise ValueError(f"unsupported scalar type {type_name}")
+
+
+def parse_typed_value(text: str, type_name: str):
+    """Turn a legacy INI value into the YAML value matching the config item type."""
+    inner = None
+    if type_name.startswith("std::vector<") and type_name.endswith(">"):
+        inner = type_name[len("std::vector<"):-1].strip()
+    if inner is None:
+        return convert_scalar(text, type_name)
+    items = split_list(text)
+    if inner == "EnumWrapper":
+        return items  # EnumVectorWrapper style list
+    if inner == "std::string":
+        return items
+    return [convert_scalar(item, inner) for item in items]
+
+
+def config_values(
+    values: dict[str, str],
+    defs: dict[str, dict[str, str]],
+    location: str,
+    skip: set[str] | None = None,
+) -> tuple[dict, list[str], int]:
+    """Return (yaml_values, skipped_unknown_keys, conversion_errors)."""
+    result: dict[str, object] = {}
+    unknown: list[str] = []
+    errors = 0
+    skip = skip or set()
+    for key in sorted(values):
+        if key in skip:
+            continue
+        definition = defs.get(key)
+        if definition is None or definition["loc"] != location:
+            if definition is None:
+                unknown.append(key)
+            continue
+        text = values[key].strip()
+        if len(text) >= 2 and text[0] == '"' and text[-1] == '"':
+            # Legacy INI quotes string values such as g-code templates.
+            text = text[1:-1]
+        try:
+            result[key] = parse_typed_value(text, definition["type"])
+        except (ValueError, ZeroDivisionError):
+            errors += 1
+    return result, unknown, errors
+
+
+# --------------------------------------------------------------------------- Conditions
+
+
+def num_literal(text: str) -> str:
+    return text if any(ch in text for ch in ".eE") else text
+
+
+def translate_condition(expression: str, ini: LegacyIni) -> str:
+    """Translate legacy SuperSlicer/Orca condition syntax to PrintStudio 3 expression syntax."""
+    out = expression
+
+    def model_eq(m):
+        return f'printer.model == "{m.group(1)}"'
+
+    out = re.sub(r'printer_model\s*==\s*"([^"]*)"', model_eq, out)
+    out = re.sub(
+        r"printer_model\s*=~\s*/([^/]*)/",
+        lambda m: f"printer.model =~ /{m.group(1)}/",
+        out,
+    )
+
+    def nozzle_eq(m):
+        return f"tool.nozzle_diameter == {m.group(1)}"
+
+    out = re.sub(r'nozzle_diameter\[0\]\s*==\s*"([^"]*)"', nozzle_eq, out)
+    if re.search(r"printer_model|nozzle_diameter\[", out):
+        raise ValueError(f"Untranslated legacy condition: {expression!r} -> {out!r}")
+    return out.strip()
+
+
+def condition_from_compatible_printers(text: str, ini: LegacyIni) -> str:
+    """Translate compatible_printers = '"Snapmaker U1 (0.4 nozzle)"' to an expression."""
+    names = re.findall(r'"([^"]+)"', text)
+    if not names:
+        raise ValueError(f"Cannot parse compatible_printers: {text!r}")
+    parts = []
+    for name in names:
+        values = ini.resolve("printer", name)
+        model = values.get("printer_model")
+        variant = values.get("printer_variant")
+        if not model or not variant:
+            raise ValueError(f"Cannot resolve legacy printer preset {name!r}")
+        parts.append(f'(printer.model == "{model}" and tool.nozzle_diameter == {variant})')
+    return " or ".join(parts)
+
+
+def condition_for_section(ini: LegacyIni, kind: str, section_name: str) -> str | None:
+    values = ini.resolve(kind, section_name)
+    condition = values.get("compatible_printers_condition", "").strip()
+    if condition:
+        return translate_condition(condition, ini)
+    compatible = values.get("compatible_printers", "").strip()
+    if compatible:
+        return condition_from_compatible_printers(compatible, ini)
+    return None
+
+
+# --------------------------------------------------------------------------- Conversion
+
+
+def model_slug(model: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", model.lower()).strip("_")
+
+
+def printer_section_name(model: str, variant: str) -> str:
+    return f"{model} ({variant} nozzle)"
+
+
+def convert(args: argparse.Namespace) -> int:
+    ini_path = Path(args.ini)
+    source_root = Path(args.source_root)
+    assets_dir = Path(args.assets_dir) if args.assets_dir else None
+    out_dir = Path(args.out)
+    if not out_dir.is_absolute():
+        out_dir = Path(__file__).resolve().parent.parent / out_dir
+
+    ini = LegacyIni(ini_path)
+    defs = load_config_defs(source_root)
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for stale in out_dir.glob("*.yaml"):
+        stale.unlink()
+    assets_out = out_dir / "assets"
+    if assets_out.exists():
+        shutil.rmtree(assets_out)
+
+    # ---- Legacy printer models and their variants -------------------------------------
+    models: list[str] = []
+    for section in ini.cp.sections():
+        if section.startswith("printer_model:"):
+            models.append(section[len("printer_model:"):])
+    if not models:
+        raise RuntimeError(f"No printer_model sections found in {ini_path}")
+
+    model_info: dict[str, dict] = {}
+    unknown_by_kind: dict[str, set[str]] = defaultdict(set)
+    errors_by_kind: dict[str, int] = defaultdict(int)
+
+    for model in models:
+        model_def = dict(ini.cp[f"printer_model:{model}"])
+        variants = [v.strip() for v in model_def.get("variants", "").split(";") if v.strip()]
+        if not variants:
+            variants = list(NOZZLES)
+        variants = sorted(variants, key=lambda v: float(v))
+
+        per_variant: dict[str, dict[str, str]] = {}
+        for variant in variants:
+            section_name = printer_section_name(model, variant)
+            if not ini.has("printer", section_name):
+                raise RuntimeError(f"Missing printer preset {section_name!r} for model {model!r}")
+            per_variant[variant] = ini.resolve("printer", section_name)
+
+        # Tool count from the widest nozzle_diameter / extruders_count value.
+        tool_count = 1
+        for values in per_variant.values():
+            if "nozzle_diameter" in values:
+                tool_count = max(tool_count, len(split_list(values["nozzle_diameter"])))
+            if "extruders_count" in values:
+                try:
+                    tool_count = max(tool_count, int(values["extruders_count"]))
+                except ValueError:
+                    pass
+
+        visual = {}
+        for old_key, new_key in (
+            ("bed_model", "bed_model"),
+            ("bed_texture", "bed_texture"),
+            ("thumbnail", "thumbnail"),
+        ):
+            asset = model_def.get(old_key, "").strip()
+            if asset and assets_dir and (assets_dir / asset).is_file():
+                visual[new_key] = asset
+
+        model_info[model] = {
+            "slug": model_slug(model),
+            "variants": variants,
+            "per_variant": per_variant,
+            "tool_count": tool_count,
+            "visual": visual,
+            "model_def": model_def,
+        }
+
+    # Copy the assets that exist next to the INI.
+    assets_out.mkdir(parents=True, exist_ok=True)
+    copied_assets = set()
+    for info in model_info.values():
+        for asset in info["visual"].values():
+            if asset in copied_assets:
+                continue
+            if assets_dir and (assets_dir / asset).is_file():
+                shutil.copyfile(assets_dir / asset, assets_out / asset)
+                copied_assets.add(asset)
+
+    # ---- vendor.yaml documents --------------------------------------------------------
+    vendor_docs: list[dict] = []
+    vendor_docs.append(
+        {
+            "kind": "vendor",
+            "id": VENDOR_ID,
+            "name": VENDOR_NAME,
+            "version": VENDOR_VERSION,
+            "features": {
+                "printer": {
+                    "multi_extruder": {"default": False},
+                },
+                "tool": {
+                    "nozzle_diameter": {"default": 0.4},
+                },
+            },
+        }
+    )
+
+    for model, info in model_info.items():
+        printer_doc = {
+            "kind": "printer",
+            "technology": "FFF",
+            "name": model,
+            "id": info["slug"],
+            "model": {"base_model": model, "model": model},
+            "tool_count": info["tool_count"],
+        }
+        if info["tool_count"] > 1:
+            printer_doc["features"] = {"multi_extruder": {"default": True}}
+        if info["visual"]:
+            printer_doc["visual"] = dict(info["visual"])
+        vendor_docs.append(printer_doc)
+
+    for nozzle in NOZZLES:
+        vendor_docs.append(
+            {
+                "kind": "tool",
+                "technology": "FFF",
+                "id": nozzle,
+                "name": nozzle,
+                "features": {"nozzle_diameter": {"default": float(nozzle)}},
+            }
+        )
+
+    vendor_docs.append(
+        {
+            "kind": "sheet",
+            "id": SHEET_ID,
+            "name": "Snapmaker Build Plate",
+            "type": SHEET_ID,
+        }
+    )
+
+    for model, info in model_info.items():
+        for variant in info["variants"]:
+            vendor_docs.append(
+                {
+                    "kind": "printer_config",
+                    "id": f'{info["slug"]}_{variant.replace(".", "")}',
+                    "name": printer_section_name(model, variant),
+                    "printer": info["slug"],
+                    "legacy_printer_model": [model],
+                    "tool_count": info["tool_count"],
+                    "tools": [{"tool": variant}],
+                    "sheet": SHEET_ID,
+                }
+            )
+
+    write_documents(out_dir / "vendor.yaml", vendor_docs)
+
+    # ---- printer presets (values from Printer-located keys) ---------------------------
+    printer_docs: list[dict] = []
+    for model, info in model_info.items():
+        # Use the 0.4 nozzle preset as the source for the printer box. The other nozzles only
+        # differ in printer_variant / no-slip print settings, which are handled elsewhere.
+        base_variant = "0.4" if "0.4" in info["per_variant"] else info["variants"][0]
+        base_values = info["per_variant"][base_variant]
+        values, unknown, errors = config_values(base_values, defs, "Printer", META_SKIP)
+        unknown_by_kind["printer"].update(unknown)
+        errors_by_kind["printer"] += errors
+        # Keep the legacy printer model value (PresetEvaluator overwrites it from the hw config,
+        # this only helps older projects/3MF snapshots).
+        values["printer_model"] = model
+        printer_docs.append(
+            {
+                "kind": "printer",
+                "id": model,
+                "name": model,
+                "condition": f'printer.model == "{model}"',
+                "values": values,
+            }
+        )
+    write_documents(out_dir / "preset-printer-snapmaker.yaml", printer_docs)
+
+    # ---- tool_print presets (Print-located keys from the printer presets) ------------
+    tool_docs: list[dict] = []
+    for model, info in model_info.items():
+        for variant in info["variants"]:
+            values, unknown, errors = config_values(
+                info["per_variant"][variant], defs, "Print", META_SKIP
+            )
+            unknown_by_kind["tool_print"].update(unknown)
+            errors_by_kind["tool_print"] += errors
+            if not values:
+                continue
+            name = f"{model} ({variant} nozzle) tool"
+            tool_docs.append(
+                {
+                    "kind": "tool_print",
+                    "id": name,
+                    "name": name,
+                    "condition": (
+                        f'printer.model == "{model}" and tool.nozzle_diameter == {variant}'
+                    ),
+                    "values": values,
+                }
+            )
+    # A printer with more than one tool requires at least one tool_print preset per tool.
+    # The conditions above cover every Snapmaker model/nozzle combination.
+    write_documents(out_dir / "preset-tool-snapmaker.yaml", tool_docs)
+
+    # ---- print presets ----------------------------------------------------------------
+    # Map printer/model + nozzle -> Print-located printer values, to provide fallback values
+    # in the print preset for the tool-overridable retraction/nozzle options.
+    def printer_print_fallback(condition: str) -> dict:
+        model_match = re.search(r'printer\.model\s*==\s*"([^"]+)"', condition)
+        nozzle_match = re.search(r"tool\.nozzle_diameter\s*==\s*([0-9.]+)", condition)
+        if model_match and model_match.group(1) in model_info:
+            info = model_info[model_match.group(1)]
+            variant = nozzle_match.group(1) if nozzle_match else "0.4"
+            if variant in info["per_variant"]:
+                values, _, _ = config_values(info["per_variant"][variant], defs, "Print", META_SKIP)
+                return values
+        return {}
+
+    print_docs: list[dict] = []
+    for name in ini.sections("print"):
+        values_raw = ini.resolve("print", name)
+        condition = condition_for_section(ini, "print", name)
+        values = printer_print_fallback(condition) if condition else {}
+        converted, unknown, errors = config_values(values_raw, defs, "Print", META_SKIP)
+        unknown_by_kind["print"].update(unknown)
+        errors_by_kind["print"] += errors
+        values.update(converted)
+        doc = {
+            "kind": "print",
+            "id": name,
+            "name": name,
+        }
+        if condition:
+            doc["condition"] = condition
+        doc["values"] = values
+        print_docs.append(doc)
+    write_documents(out_dir / "preset-print-snapmaker.yaml", print_docs)
+
+    # ---- filament presets -------------------------------------------------------------
+    filament_docs: list[dict] = []
+    for name in ini.sections("filament"):
+        raw = ini.resolve("filament", name)
+        condition = condition_for_section(ini, "filament", name)
+        values, unknown, errors = config_values(raw, defs, "Filament", META_SKIP)
+        unknown_by_kind["filament"].update(unknown)
+        errors_by_kind["filament"] += errors
+        doc = {
+            "kind": "filament",
+            "id": name,
+            "name": name,
+        }
+        if condition:
+            doc["condition"] = condition
+        doc["values"] = values
+        filament_docs.append(doc)
+
+    # The old bundle only has U1 filaments. Give the other Snapmaker printers generic
+    # PLA and PETG presets based on the U1 0.4 nozzle Generic profiles.
+    for material, source_name in (
+        ("PLA", "Generic PLA @U1 0.4 nozzle"),
+        ("PETG", "Generic PETG @U1 0.4 nozzle"),
+    ):
+        if not ini.has("filament", source_name):
+            continue
+        raw = ini.resolve("filament", source_name)
+        values, _, _ = config_values(raw, defs, "Filament", META_SKIP)
+        name = f"Generic {material} @Snapmaker"
+        filament_docs.append(
+            {
+                "kind": "filament",
+                "id": name,
+                "name": name,
+                "condition": 'printer.model != "Snapmaker U1"',
+                "values": values,
+            }
+        )
+
+    write_documents(out_dir / "preset-filament-snapmaker.yaml", filament_docs)
+
+    # ---- report -----------------------------------------------------------------------
+    print(f"Wrote Snapmaker {VENDOR_VERSION} to {out_dir}")
+    print(f"  printer models: {len(model_info)}")
+    print(f"  printer configs: {sum(len(i['variants']) for i in model_info.values())}")
+    print(f"  printer presets: {len(printer_docs)}")
+    print(f"  tool_print presets: {len(tool_docs)}")
+    print(f"  print presets: {len(print_docs)}")
+    print(f"  filament presets: {len(filament_docs)}")
+    print(f"  assets copied: {sorted(copied_assets)}")
+    for kind in ("printer", "tool_print", "print", "filament"):
+        if errors_by_kind[kind]:
+            print(f"  {kind}: {errors_by_kind[kind]} value conversion error(s) skipped")
+    if args.verbose:
+        for kind, keys in unknown_by_kind.items():
+            print(f"  {kind} unsupported legacy keys: {', '.join(sorted(keys))}")
+    return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--ini",
+        default=r"E:\PrintStudio_Super\resources\profiles\bundled\Snapmaker.ini",
+    )
+    parser.add_argument(
+        "--assets-dir",
+        default=r"E:\PrintStudio_Super\resources\profiles\bundled\Snapmaker",
+    )
+    parser.add_argument("--source-root", default=r"E:\PrintStudio\source")
+    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.0")
+    parser.add_argument("--verbose", action="store_true")
+    return convert(parser.parse_args())
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
