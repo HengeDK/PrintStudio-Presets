@@ -1,7 +1,7 @@
 kind: "vendor"
 id: "Snapmaker"
 name: "Snapmaker"
-version: "1.0.3"
+version: "1.0.4"
 features:
   printer:
     multi_extruder:
@@ -29,7 +29,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker J1 (0.4 nozzle)"
-id: "snapmaker_j1_04"
+id: "snapmaker_j1"
 model:
   base_model: "Snapmaker J1"
   model: "Snapmaker J1"
@@ -90,7 +90,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A250 (0.4 nozzle)"
-id: "snapmaker_a250_04"
+id: "snapmaker_a250"
 model:
   base_model: "Snapmaker A250"
   model: "Snapmaker A250"
@@ -142,7 +142,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A350 (0.4 nozzle)"
-id: "snapmaker_a350_04"
+id: "snapmaker_a350"
 model:
   base_model: "Snapmaker A350"
   model: "Snapmaker A350"
@@ -197,7 +197,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A250 Dual (0.4 nozzle)"
-id: "snapmaker_a250_dual_04"
+id: "snapmaker_a250_dual"
 model:
   base_model: "Snapmaker A250 Dual"
   model: "Snapmaker A250 Dual"
@@ -261,7 +261,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A350 Dual (0.4 nozzle)"
-id: "snapmaker_a350_dual_04"
+id: "snapmaker_a350_dual"
 model:
   base_model: "Snapmaker A350 Dual"
   model: "Snapmaker A350 Dual"
@@ -322,7 +322,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A250 QSKit (0.4 nozzle)"
-id: "snapmaker_a250_qskit_04"
+id: "snapmaker_a250_qskit"
 model:
   base_model: "Snapmaker A250 QSKit"
   model: "Snapmaker A250 QSKit"
@@ -374,7 +374,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A350 QSKit (0.4 nozzle)"
-id: "snapmaker_a350_qskit_04"
+id: "snapmaker_a350_qskit"
 model:
   base_model: "Snapmaker A350 QSKit"
   model: "Snapmaker A350 QSKit"
@@ -426,7 +426,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A250 BKit (0.4 nozzle)"
-id: "snapmaker_a250_bkit_04"
+id: "snapmaker_a250_bkit"
 model:
   base_model: "Snapmaker A250 BKit"
   model: "Snapmaker A250 BKit"
@@ -478,7 +478,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A350 BKit (0.4 nozzle)"
-id: "snapmaker_a350_bkit_04"
+id: "snapmaker_a350_bkit"
 model:
   base_model: "Snapmaker A350 BKit"
   model: "Snapmaker A350 BKit"
@@ -530,7 +530,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A250 QS+B Kit (0.4 nozzle)"
-id: "snapmaker_a250_qs_b_kit_04"
+id: "snapmaker_a250_qs_b_kit"
 model:
   base_model: "Snapmaker A250 QS+B Kit"
   model: "Snapmaker A250 QS+B Kit"
@@ -582,7 +582,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A350 QS+B Kit (0.4 nozzle)"
-id: "snapmaker_a350_qs_b_kit_04"
+id: "snapmaker_a350_qs_b_kit"
 model:
   base_model: "Snapmaker A350 QS+B Kit"
   model: "Snapmaker A350 QS+B Kit"
@@ -637,7 +637,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A250 Dual QSKit (0.4 nozzle)"
-id: "snapmaker_a250_dual_qskit_04"
+id: "snapmaker_a250_dual_qskit"
 model:
   base_model: "Snapmaker A250 Dual QSKit"
   model: "Snapmaker A250 Dual QSKit"
@@ -701,7 +701,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A350 Dual QSKit (0.4 nozzle)"
-id: "snapmaker_a350_dual_qskit_04"
+id: "snapmaker_a350_dual_qskit"
 model:
   base_model: "Snapmaker A350 Dual QSKit"
   model: "Snapmaker A350 Dual QSKit"
@@ -765,7 +765,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A250 Dual BKit (0.4 nozzle)"
-id: "snapmaker_a250_dual_bkit_04"
+id: "snapmaker_a250_dual_bkit"
 model:
   base_model: "Snapmaker A250 Dual BKit"
   model: "Snapmaker A250 Dual BKit"
@@ -829,7 +829,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A350 Dual BKit (0.4 nozzle)"
-id: "snapmaker_a350_dual_bkit_04"
+id: "snapmaker_a350_dual_bkit"
 model:
   base_model: "Snapmaker A350 Dual BKit"
   model: "Snapmaker A350 Dual BKit"
@@ -893,7 +893,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A250 Dual QS+B Kit (0.4 nozzle)"
-id: "snapmaker_a250_dual_qs_b_kit_04"
+id: "snapmaker_a250_dual_qs_b_kit"
 model:
   base_model: "Snapmaker A250 Dual QS+B Kit"
   model: "Snapmaker A250 Dual QS+B Kit"
@@ -957,7 +957,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker A350 Dual QS+B Kit (0.4 nozzle)"
-id: "snapmaker_a350_dual_qs_b_kit_04"
+id: "snapmaker_a350_dual_qs_b_kit"
 model:
   base_model: "Snapmaker A350 Dual QS+B Kit"
   model: "Snapmaker A350 Dual QS+B Kit"
@@ -1021,7 +1021,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker Artisan (0.4 nozzle)"
-id: "snapmaker_artisan_04"
+id: "snapmaker_artisan"
 model:
   base_model: "Snapmaker Artisan"
   model: "Snapmaker Artisan"
@@ -1085,7 +1085,7 @@ visual:
 kind: "printer"
 technology: "FFF"
 name: "Snapmaker U1 (0.4 nozzle)"
-id: "snapmaker_u1_04"
+id: "snapmaker_u1"
 model:
   base_model: "Snapmaker U1"
   model: "Snapmaker U1"
@@ -1180,7 +1180,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_j1_04"
 name: "Snapmaker J1 (0.4 nozzle)"
-printer: "snapmaker_j1_04"
+printer: "snapmaker_j1"
 legacy_printer_model: ["Snapmaker J1"]
 tool_count: 2
 tools:
@@ -1220,7 +1220,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a250_04"
 name: "Snapmaker A250 (0.4 nozzle)"
-printer: "snapmaker_a250_04"
+printer: "snapmaker_a250"
 legacy_printer_model: ["Snapmaker A250"]
 tool_count: 1
 tools:
@@ -1260,7 +1260,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a350_04"
 name: "Snapmaker A350 (0.4 nozzle)"
-printer: "snapmaker_a350_04"
+printer: "snapmaker_a350"
 legacy_printer_model: ["Snapmaker A350"]
 tool_count: 1
 tools:
@@ -1300,7 +1300,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a250_dual_04"
 name: "Snapmaker A250 Dual (0.4 nozzle)"
-printer: "snapmaker_a250_dual_04"
+printer: "snapmaker_a250_dual"
 legacy_printer_model: ["Snapmaker A250 Dual"]
 tool_count: 2
 tools:
@@ -1340,7 +1340,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a350_dual_04"
 name: "Snapmaker A350 Dual (0.4 nozzle)"
-printer: "snapmaker_a350_dual_04"
+printer: "snapmaker_a350_dual"
 legacy_printer_model: ["Snapmaker A350 Dual"]
 tool_count: 2
 tools:
@@ -1380,7 +1380,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a250_qskit_04"
 name: "Snapmaker A250 QSKit (0.4 nozzle)"
-printer: "snapmaker_a250_qskit_04"
+printer: "snapmaker_a250_qskit"
 legacy_printer_model: ["Snapmaker A250 QSKit"]
 tool_count: 1
 tools:
@@ -1420,7 +1420,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a350_qskit_04"
 name: "Snapmaker A350 QSKit (0.4 nozzle)"
-printer: "snapmaker_a350_qskit_04"
+printer: "snapmaker_a350_qskit"
 legacy_printer_model: ["Snapmaker A350 QSKit"]
 tool_count: 1
 tools:
@@ -1460,7 +1460,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a250_bkit_04"
 name: "Snapmaker A250 BKit (0.4 nozzle)"
-printer: "snapmaker_a250_bkit_04"
+printer: "snapmaker_a250_bkit"
 legacy_printer_model: ["Snapmaker A250 BKit"]
 tool_count: 1
 tools:
@@ -1500,7 +1500,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a350_bkit_04"
 name: "Snapmaker A350 BKit (0.4 nozzle)"
-printer: "snapmaker_a350_bkit_04"
+printer: "snapmaker_a350_bkit"
 legacy_printer_model: ["Snapmaker A350 BKit"]
 tool_count: 1
 tools:
@@ -1540,7 +1540,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a250_qs_b_kit_04"
 name: "Snapmaker A250 QS+B Kit (0.4 nozzle)"
-printer: "snapmaker_a250_qs_b_kit_04"
+printer: "snapmaker_a250_qs_b_kit"
 legacy_printer_model: ["Snapmaker A250 QS+B Kit"]
 tool_count: 1
 tools:
@@ -1580,7 +1580,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a350_qs_b_kit_04"
 name: "Snapmaker A350 QS+B Kit (0.4 nozzle)"
-printer: "snapmaker_a350_qs_b_kit_04"
+printer: "snapmaker_a350_qs_b_kit"
 legacy_printer_model: ["Snapmaker A350 QS+B Kit"]
 tool_count: 1
 tools:
@@ -1620,7 +1620,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a250_dual_qskit_04"
 name: "Snapmaker A250 Dual QSKit (0.4 nozzle)"
-printer: "snapmaker_a250_dual_qskit_04"
+printer: "snapmaker_a250_dual_qskit"
 legacy_printer_model: ["Snapmaker A250 Dual QSKit"]
 tool_count: 2
 tools:
@@ -1660,7 +1660,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a350_dual_qskit_04"
 name: "Snapmaker A350 Dual QSKit (0.4 nozzle)"
-printer: "snapmaker_a350_dual_qskit_04"
+printer: "snapmaker_a350_dual_qskit"
 legacy_printer_model: ["Snapmaker A350 Dual QSKit"]
 tool_count: 2
 tools:
@@ -1700,7 +1700,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a250_dual_bkit_04"
 name: "Snapmaker A250 Dual BKit (0.4 nozzle)"
-printer: "snapmaker_a250_dual_bkit_04"
+printer: "snapmaker_a250_dual_bkit"
 legacy_printer_model: ["Snapmaker A250 Dual BKit"]
 tool_count: 2
 tools:
@@ -1740,7 +1740,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a350_dual_bkit_04"
 name: "Snapmaker A350 Dual BKit (0.4 nozzle)"
-printer: "snapmaker_a350_dual_bkit_04"
+printer: "snapmaker_a350_dual_bkit"
 legacy_printer_model: ["Snapmaker A350 Dual BKit"]
 tool_count: 2
 tools:
@@ -1780,7 +1780,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a250_dual_qs_b_kit_04"
 name: "Snapmaker A250 Dual QS+B Kit (0.4 nozzle)"
-printer: "snapmaker_a250_dual_qs_b_kit_04"
+printer: "snapmaker_a250_dual_qs_b_kit"
 legacy_printer_model: ["Snapmaker A250 Dual QS+B Kit"]
 tool_count: 2
 tools:
@@ -1820,7 +1820,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_a350_dual_qs_b_kit_04"
 name: "Snapmaker A350 Dual QS+B Kit (0.4 nozzle)"
-printer: "snapmaker_a350_dual_qs_b_kit_04"
+printer: "snapmaker_a350_dual_qs_b_kit"
 legacy_printer_model: ["Snapmaker A350 Dual QS+B Kit"]
 tool_count: 2
 tools:
@@ -1860,7 +1860,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_artisan_04"
 name: "Snapmaker Artisan (0.4 nozzle)"
-printer: "snapmaker_artisan_04"
+printer: "snapmaker_artisan"
 legacy_printer_model: ["Snapmaker Artisan"]
 tool_count: 2
 tools:
@@ -1900,7 +1900,7 @@ sheet: "snapmaker"
 kind: "printer_config"
 id: "snapmaker_u1_04"
 name: "Snapmaker U1 (0.4 nozzle)"
-printer: "snapmaker_u1_04"
+printer: "snapmaker_u1"
 legacy_printer_model: ["Snapmaker U1"]
 tool_count: 4
 tools:

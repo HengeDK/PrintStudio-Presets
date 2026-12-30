@@ -41,7 +41,7 @@ from pathlib import Path
 
 VENDOR_ID = "Snapmaker"
 VENDOR_NAME = "Snapmaker"
-VENDOR_VERSION = "1.0.3"
+VENDOR_VERSION = "1.0.4"
 DEFAULT_ASSET_DIRS = [
     r"E:\PrusaSlicer-makerworld\resources\profiles\Snapmaker",
     r"E:\PrintStudio_Super\resources\profiles\bundled\Snapmaker",
@@ -466,6 +466,12 @@ def printer_section_name(model: str, variant: str) -> str:
     return f"{model} ({variant} nozzle)"
 
 
+def hardware_printer_id(slug: str, variant: str) -> str:
+    # Keep the pre-1.0.2 id for the default 0.4 nozzle so saved selections and physical
+    # printers created with older bundle versions migrate to the renamed hardware config.
+    return slug if variant == "0.4" else f"{slug}_{variant.replace('.', '')}"
+
+
 def find_asset(asset: str, asset_dirs: list[Path]) -> Path | None:
     for directory in asset_dirs:
         candidate = directory / asset
@@ -611,7 +617,7 @@ def convert(args: argparse.Namespace) -> int:
                 "kind": "printer",
                 "technology": "FFF",
                 "name": printer_section_name(model, variant),
-                "id": f'{info["slug"]}_{variant.replace(".", "")}',
+                "id": hardware_printer_id(info["slug"], variant),
                 "model": {"base_model": model, "model": model},
                 "tool_count": info["tool_count"],
             }
@@ -648,7 +654,7 @@ def convert(args: argparse.Namespace) -> int:
                     "kind": "printer_config",
                     "id": f'{info["slug"]}_{variant.replace(".", "")}',
                     "name": printer_section_name(model, variant),
-                    "printer": f'{info["slug"]}_{variant.replace(".", "")}',
+                    "printer": hardware_printer_id(info["slug"], variant),
                     "legacy_printer_model": [model],
                     "tool_count": info["tool_count"],
                     "tools": [{"tool": variant}],
@@ -815,7 +821,7 @@ def main() -> int:
         "PrusaSlicer-makerworld folder followed by the PrintStudio_Super U1 folder.",
     )
     parser.add_argument("--source-root", default=r"E:\PrintStudio\source")
-    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.3")
+    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.4")
     parser.add_argument("--verbose", action="store_true")
     return convert(parser.parse_args())
 
