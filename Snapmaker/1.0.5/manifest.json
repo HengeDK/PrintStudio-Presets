@@ -129,7 +129,7 @@
     },
     {
         "filename": "preset-print-snapmaker.yaml",
-        "filehash": "6B1E2F51A06BA4DBE26487C6B72FF2BEE05FB18513AEF4E5067666CF146DF0E5"
+        "filehash": "17C36EB71DB3445CBD9ECEADBDB0E28F92BA6032EA0987DD00D6F3BC2E4F1110"
     },
     {
         "filename": "preset-printer-snapmaker.yaml",
@@ -141,6 +141,6 @@
     },
     {
         "filename": "vendor.yaml",
-        "filehash": "7F3A613600C9E4856E311DE378514EBBB4F3D026DAD25117A567D9F83997AEA0"
+        "filehash": "5C9B4109EA16A6391A4D9AD83B0C503F9E3BDB2782CCBF9594B0533769355A73"
     }
 ]

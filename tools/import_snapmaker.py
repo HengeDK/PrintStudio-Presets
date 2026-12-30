@@ -41,7 +41,16 @@ from pathlib import Path
 
 VENDOR_ID = "Snapmaker"
 VENDOR_NAME = "Snapmaker"
-VENDOR_VERSION = "1.0.4"
+VENDOR_VERSION = "1.0.5"
+ADAPTIVE_BED_MESH_KEYS = {
+    "adaptive_bed_mesh",
+    "bed_mesh_min",
+    "bed_mesh_max",
+    "bed_mesh_probe_distance",
+    "adaptive_bed_mesh_margin",
+    "bed_mesh_min_probe_count",
+    "bed_mesh_max_probe_count",
+}
 DEFAULT_ASSET_DIRS = [
     r"E:\PrusaSlicer-makerworld\resources\profiles\Snapmaker",
     r"E:\PrintStudio_Super\resources\profiles\bundled\Snapmaker",
@@ -693,7 +702,7 @@ def convert(args: argparse.Namespace) -> int:
     for model, info in model_info.items():
         for variant in info["variants"]:
             values, unknown, errors = config_values(
-                info["per_variant"][variant], defs, "Print", META_SKIP
+                info["per_variant"][variant], defs, "Print", META_SKIP | ADAPTIVE_BED_MESH_KEYS
             )
             unknown_by_kind["tool_print"].update(unknown)
             errors_by_kind["tool_print"] += errors
@@ -821,7 +830,7 @@ def main() -> int:
         "PrusaSlicer-makerworld folder followed by the PrintStudio_Super U1 folder.",
     )
     parser.add_argument("--source-root", default=r"E:\PrintStudio\source")
-    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.4")
+    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.5")
     parser.add_argument("--verbose", action="store_true")
     return convert(parser.parse_args())
 
