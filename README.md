@@ -60,6 +60,34 @@ Always commit `vendor_indices.zip`, the `<Vendor>/<version>/` output and the
 line ending conversion so the SHA-256 hashes in each `manifest.json` match the bytes served by
 raw.githubusercontent.com.
 
+## Included vendors
+
+- **Snapmaker 1.0.0** — 19 printer models (J1, A250/A350 kits, Artisan, U1), 76 printer
+  configurations, 86 print presets, 76 tool_print presets and 14 filament presets, converted
+  from `E:\PrintStudio_Super\resources\profiles\bundled\Snapmaker.ini` (SuperSlicer/Orca INI
+  format, Orca-derived Snapmaker profiles by macdylan) plus the bundled Snapmaker U1 assets.
+
+### Re-running the Snapmaker conversion
+
+```powershell
+C:\Python313\python.exe tools\import_snapmaker.py --verbose
+C:\Python313\python.exe tools\build_repo.py
+```
+
+`import_snapmaker.py` reads the config item names, locations and value types from the
+PrintStudio domain sources and splits the old INI into the PrintStudio 3 boxes:
+
+- printer preset values -> `kind: printer` (Printer settings)
+- print preset values -> `kind: print` (Print settings)
+- old printer-profile retraction/nozzle settings -> `kind: tool_print`, conditioned on
+  `printer.model` and `tool.nozzle_diameter`
+- filament values -> `kind: filament`
+- `compatible_printers` / `compatible_printers_condition` -> new expression conditions
+
+Legacy Orca-only keys that PrintStudio 3 does not define (for example `wall_loops`-era
+tree-support extras, `bridge_density`, `precise_outer_wall`) are skipped with a report from
+`--verbose`; everything that maps to a PrintStudio 3 config item is converted.
+
 ## Notes
 
 - Only add vendors/profiles that are meant to ship with PrintStudio (licence and accuracy are
