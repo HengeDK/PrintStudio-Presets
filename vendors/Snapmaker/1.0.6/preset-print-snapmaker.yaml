@@ -8658,13 +8658,6 @@ id: "0.20mm Standard @Snapmaker U1 (0.4 nozzle)"
 name: "0.20mm Standard @Snapmaker U1 (0.4 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.4)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.32
   min_layer_height: 0.08
@@ -8762,13 +8755,6 @@ id: "0.20mm High Quality @Snapmaker U1 (0.4 nozzle)"
 name: "0.20mm High Quality @Snapmaker U1 (0.4 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.4)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.32
   min_layer_height: 0.08
@@ -8867,13 +8853,6 @@ id: "0.08mm Standard @Snapmaker U1 (0.4 nozzle)"
 name: "0.08mm Standard @Snapmaker U1 (0.4 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.4)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.32
   min_layer_height: 0.08
@@ -8971,13 +8950,6 @@ id: "0.12mm Standard @Snapmaker U1 (0.4 nozzle)"
 name: "0.12mm Standard @Snapmaker U1 (0.4 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.4)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.32
   min_layer_height: 0.08
@@ -9075,13 +9047,6 @@ id: "0.16mm Standard @Snapmaker U1 (0.4 nozzle)"
 name: "0.16mm Standard @Snapmaker U1 (0.4 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.4)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.32
   min_layer_height: 0.08
@@ -9179,13 +9144,6 @@ id: "0.24mm Standard @Snapmaker U1 (0.4 nozzle)"
 name: "0.24mm Standard @Snapmaker U1 (0.4 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.4)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.32
   min_layer_height: 0.08
@@ -9283,13 +9241,6 @@ id: "0.28mm Standard @Snapmaker U1 (0.4 nozzle)"
 name: "0.28mm Standard @Snapmaker U1 (0.4 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.4)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.32
   min_layer_height: 0.08
@@ -9387,13 +9338,6 @@ id: "0.10mm Color Mixing @Snapmaker U1 (0.4 nozzle)"
 name: "0.10mm Color Mixing @Snapmaker U1 (0.4 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.4)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.32
   min_layer_height: 0.08
@@ -9492,13 +9436,6 @@ id: "0.08mm High Quality @Snapmaker U1 (0.2 nozzle)"
 name: "0.08mm High Quality @Snapmaker U1 (0.2 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.2)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.14
   min_layer_height: 0.04
@@ -9595,13 +9532,6 @@ id: "0.10mm High Quality @Snapmaker U1 (0.2 nozzle)"
 name: "0.10mm High Quality @Snapmaker U1 (0.2 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.2)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.14
   min_layer_height: 0.04
@@ -9698,13 +9628,6 @@ id: "0.12mm Standard @Snapmaker U1 (0.2 nozzle)"
 name: "0.12mm Standard @Snapmaker U1 (0.2 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.2)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.14
   min_layer_height: 0.04
@@ -9801,13 +9724,6 @@ id: "0.18mm Standard @Snapmaker U1 (0.6 nozzle)"
 name: "0.18mm Standard @Snapmaker U1 (0.6 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.6)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.42
   min_layer_height: 0.12
@@ -9904,13 +9820,6 @@ id: "0.24mm Standard @Snapmaker U1 (0.6 nozzle)"
 name: "0.24mm Standard @Snapmaker U1 (0.6 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.6)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.42
   min_layer_height: 0.12
@@ -10007,13 +9916,6 @@ id: "0.30mm Standard @Snapmaker U1 (0.6 nozzle)"
 name: "0.30mm Standard @Snapmaker U1 (0.6 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.6)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.42
   min_layer_height: 0.12
@@ -10110,13 +10012,6 @@ id: "0.24mm Standard @Snapmaker U1 (0.8 nozzle)"
 name: "0.24mm Standard @Snapmaker U1 (0.8 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.8)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.56
   min_layer_height: 0.16
@@ -10213,13 +10108,6 @@ id: "0.32mm Standard @Snapmaker U1 (0.8 nozzle)"
 name: "0.32mm Standard @Snapmaker U1 (0.8 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.8)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.56
   min_layer_height: 0.16
@@ -10316,13 +10204,6 @@ id: "0.40mm Standard @Snapmaker U1 (0.8 nozzle)"
 name: "0.40mm Standard @Snapmaker U1 (0.8 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.8)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.56
   min_layer_height: 0.16
@@ -10419,13 +10300,6 @@ id: "0.40mm Strength @Snapmaker U1 (0.8 nozzle)"
 name: "0.40mm Strength @Snapmaker U1 (0.8 nozzle)"
 condition: "(printer.model == \"Snapmaker U1\" and tool.nozzle_diameter == 0.8)"
 values:
-  adaptive_bed_mesh: true
-  adaptive_bed_mesh_margin: 5.0
-  bed_mesh_max: [267.0, 267.0]
-  bed_mesh_max_probe_count: 11
-  bed_mesh_min: [3.0, 3.0]
-  bed_mesh_min_probe_count: 3
-  bed_mesh_probe_distance: [50.0, 50.0]
   deretract_speed: 30.0
   max_layer_height: 0.56
   min_layer_height: 0.16

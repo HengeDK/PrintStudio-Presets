@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Convert the legacy Snapmaker.ini (SuperSlicer/Orca style) into a PrintStudio 3 vendor bundle.
 
 Usage (defaults match the build machine):
@@ -41,7 +41,7 @@ from pathlib import Path
 
 VENDOR_ID = "Snapmaker"
 VENDOR_NAME = "Snapmaker"
-VENDOR_VERSION = "1.0.5"
+VENDOR_VERSION = "1.0.6"
 ADAPTIVE_BED_MESH_KEYS = {
     "adaptive_bed_mesh",
     "bed_mesh_min",
@@ -830,7 +830,7 @@ def main() -> int:
         "PrusaSlicer-makerworld folder followed by the PrintStudio_Super U1 folder.",
     )
     parser.add_argument("--source-root", default=r"E:\PrintStudio\source")
-    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.5")
+    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.6")
     parser.add_argument("--verbose", action="store_true")
     return convert(parser.parse_args())
 

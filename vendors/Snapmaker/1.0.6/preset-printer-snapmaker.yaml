@@ -500,7 +500,14 @@ id: "Snapmaker U1"
 name: "Snapmaker U1"
 condition: "printer.model == \"Snapmaker U1\""
 values:
+  adaptive_bed_mesh: true
+  adaptive_bed_mesh_margin: 5.0
   autoemit_temperature_commands: false
+  bed_mesh_max: [267.0, 267.0]
+  bed_mesh_max_probe_count: 11
+  bed_mesh_min: [3.0, 3.0]
+  bed_mesh_min_probe_count: 3
+  bed_mesh_probe_distance: [50.0, 50.0]
   bed_shape: ["0.5x1", "270.5x1", "270.5x271", "0.5x271"]
   before_layer_gcode: ";BEFORE_LAYER_CHANGE\n;{layer_z}\nG92 E0\nTIMELAPSE_TAKE_FRAME\nDEFECT_DETECTION_DETECT\nSET_PRINT_STATS_INFO TOTAL_LAYER={total_layer_count} CURRENT_LAYER={layer_num+1}"
   end_gcode: ";===== Snapmaker U1 end =====\nG92 E0\nM104 S0 T0\nM104 S0 T1\nM104 S0 T2\nM104 S0 T3\nM106 S255\nG1 E-10 F1800\nG17\nG3 Z{layer_z + 0.4} I-1.217 J.031 P1 F30000\nM106 S0\nPRINT_END\nTIMELAPSE_STOP"
