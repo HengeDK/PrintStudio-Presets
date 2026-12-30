@@ -41,7 +41,7 @@ from pathlib import Path
 
 VENDOR_ID = "Snapmaker"
 VENDOR_NAME = "Snapmaker"
-VENDOR_VERSION = "1.0.6"
+VENDOR_VERSION = "1.0.7"
 ADAPTIVE_BED_MESH_KEYS = {
     "adaptive_bed_mesh",
     "bed_mesh_min",
@@ -747,6 +747,10 @@ def convert(args: argparse.Namespace) -> int:
         unknown_by_kind["print"].update(unknown)
         errors_by_kind["print"] += errors
         values.update(converted)
+        # Snapmaker U1's start G-code already feeds, purges and cleans all toolheads.
+        # PrusaSlicer's extra front-edge MM priming lines collide with centered prints.
+        if condition and "Snapmaker U1" in condition:
+            values.setdefault("single_extruder_multi_material_priming", False)
         doc = {
             "kind": "print",
             "id": name,
@@ -830,7 +834,7 @@ def main() -> int:
         "PrusaSlicer-makerworld folder followed by the PrintStudio_Super U1 folder.",
     )
     parser.add_argument("--source-root", default=r"E:\PrintStudio\source")
-    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.6")
+    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.7")
     parser.add_argument("--verbose", action="store_true")
     return convert(parser.parse_args())
 

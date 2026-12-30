@@ -62,10 +62,11 @@ raw.githubusercontent.com.
 
 ## Included vendors
 
-- **Snapmaker 1.0.6** — 19 printer models (J1, A250/A350 kits, Artisan, U1), 76 printer
+- **Snapmaker 1.0.7** - 19 printer models (J1, A250/A350 kits, Artisan, U1), 76 printer
   configurations, 86 print presets, 76 tool_print presets and 14 filament presets, converted
   from `E:\PrintStudio_Super\resources\profiles\bundled\Snapmaker.ini` (SuperSlicer/Orca INI
-  format, Orca-derived Snapmaker profiles by macdylan).
+  format, Orca-derived Snapmaker profiles by macdylan). U1 print presets disable PrusaSlicer's
+  separate front-edge MM priming lines, since the U1 start G-code primes all toolheads itself.
 - Bed models, bed textures and thumbnails are taken from
   `E:\PrusaSlicer-makerworld\resources\profiles\Snapmaker` and the PrintStudio_Super
   `Snapmaker` folder (U1). The U1 bed STL is translated -0.08 mm in Z so its top surface

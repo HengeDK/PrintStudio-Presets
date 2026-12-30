@@ -8718,6 +8718,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -8816,6 +8817,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -8913,6 +8915,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -9010,6 +9013,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -9107,6 +9111,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -9204,6 +9209,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -9301,6 +9307,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -9399,6 +9406,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -9496,6 +9504,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -9592,6 +9601,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -9688,6 +9698,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -9784,6 +9795,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -9880,6 +9892,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -9976,6 +9989,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -10072,6 +10086,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -10168,6 +10183,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -10264,6 +10280,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
@@ -10360,6 +10377,7 @@ values:
   raft_layers: 0
   resolution: 0.0125
   seam_position: "aligned"
+  single_extruder_multi_material_priming: false
   skirt_distance: 2.0
   skirt_height: 1
   skirts: 0
