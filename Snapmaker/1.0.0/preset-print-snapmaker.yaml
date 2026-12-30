@@ -29,7 +29,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.22
   external_perimeter_speed: 100.0
@@ -46,7 +46,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 85.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.22
   infill_speed: 85.0
@@ -86,7 +86,7 @@ values:
   solid_infill_speed: 120.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -157,7 +157,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.22
   external_perimeter_speed: 145.0
@@ -174,7 +174,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.22
   infill_speed: 250.0
@@ -214,7 +214,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -318,7 +318,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 70.0
@@ -335,7 +335,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 85.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.45
   infill_speed: 90.0
@@ -375,7 +375,7 @@ values:
   solid_infill_speed: 120.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -446,7 +446,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -463,7 +463,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.45
   infill_speed: 250.0
@@ -503,7 +503,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -575,7 +575,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -592,7 +592,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.45
   infill_speed: 160.0
@@ -632,7 +632,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -704,7 +704,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.22
   external_perimeter_speed: 100.0
@@ -721,7 +721,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 85.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.22
   infill_speed: 100.0
@@ -761,7 +761,7 @@ values:
   solid_infill_speed: 120.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -832,7 +832,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.22
   external_perimeter_speed: 145.0
@@ -849,7 +849,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.22
   infill_speed: 250.0
@@ -889,7 +889,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -961,7 +961,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.22
   external_perimeter_speed: 145.0
@@ -978,7 +978,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.22
   infill_speed: 160.0
@@ -1018,7 +1018,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -1090,7 +1090,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 75.0
@@ -1107,7 +1107,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 85.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.45
   infill_speed: 90.0
@@ -1147,7 +1147,7 @@ values:
   solid_infill_speed: 120.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -1218,7 +1218,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -1235,7 +1235,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.45
   infill_speed: 250.0
@@ -1275,7 +1275,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -1347,7 +1347,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -1364,7 +1364,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.45
   infill_speed: 160.0
@@ -1404,7 +1404,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -1476,7 +1476,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.22
   external_perimeter_speed: 100.0
@@ -1493,7 +1493,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 85.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.22
   infill_speed: 100.0
@@ -1533,7 +1533,7 @@ values:
   solid_infill_speed: 120.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -1604,7 +1604,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.22
   external_perimeter_speed: 145.0
@@ -1621,7 +1621,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.22
   infill_speed: 250.0
@@ -1661,7 +1661,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -1733,7 +1733,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.22
   external_perimeter_speed: 145.0
@@ -1750,7 +1750,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.22
   infill_speed: 160.0
@@ -1790,7 +1790,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -1862,7 +1862,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 80.0
@@ -1879,7 +1879,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 85.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.45
   infill_speed: 95.0
@@ -1919,7 +1919,7 @@ values:
   solid_infill_speed: 100.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -1990,7 +1990,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -2007,7 +2007,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.45
   infill_speed: 250.0
@@ -2047,7 +2047,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -2119,7 +2119,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -2136,7 +2136,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.45
   infill_speed: 160.0
@@ -2176,7 +2176,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -2248,7 +2248,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 90.0
@@ -2265,7 +2265,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 50.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.62
   infill_speed: 100.0
@@ -2305,7 +2305,7 @@ values:
   solid_infill_speed: 100.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -2376,7 +2376,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 145.0
@@ -2393,7 +2393,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.62
   infill_speed: 250.0
@@ -2433,7 +2433,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -2505,7 +2505,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 145.0
@@ -2522,7 +2522,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.62
   infill_speed: 160.0
@@ -2562,7 +2562,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -2634,7 +2634,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 70.0
@@ -2651,7 +2651,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 85.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.45
   infill_speed: 95.0
@@ -2691,7 +2691,7 @@ values:
   solid_infill_speed: 100.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -2762,7 +2762,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -2779,7 +2779,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.45
   infill_speed: 250.0
@@ -2819,7 +2819,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -2891,7 +2891,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -2908,7 +2908,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.45
   infill_speed: 160.0
@@ -2948,7 +2948,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -3020,7 +3020,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 90.0
@@ -3037,7 +3037,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 85.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.45
   infill_speed: 95.0
@@ -3077,7 +3077,7 @@ values:
   solid_infill_speed: 100.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -3148,7 +3148,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -3165,7 +3165,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.45
   infill_speed: 250.0
@@ -3205,7 +3205,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -3277,7 +3277,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -3294,7 +3294,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.45
   infill_speed: 160.0
@@ -3334,7 +3334,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -3406,7 +3406,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 90.0
@@ -3423,7 +3423,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 85.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.45
   infill_speed: 100.0
@@ -3463,7 +3463,7 @@ values:
   solid_infill_speed: 100.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -3534,7 +3534,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -3551,7 +3551,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.45
   infill_speed: 250.0
@@ -3591,7 +3591,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -3663,7 +3663,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -3680,7 +3680,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.45
   infill_speed: 160.0
@@ -3720,7 +3720,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -3792,7 +3792,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: false
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 5000.0
   external_perimeter_extrusion_width: 0.5
   external_perimeter_speed: 180.0
@@ -3809,7 +3809,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 280.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 15000.0
   infill_extrusion_width: 0.5
   infill_speed: 200.0
@@ -3850,7 +3850,7 @@ values:
   solid_infill_speed: 280.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -3922,7 +3922,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: false
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1600.0
   external_perimeter_extrusion_width: 0.5
   external_perimeter_speed: 180.0
@@ -3939,7 +3939,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 200.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 3000.0
   infill_extrusion_width: 0.5
   infill_speed: 200.0
@@ -3980,7 +3980,7 @@ values:
   solid_infill_speed: 200.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -4052,7 +4052,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 90.0
@@ -4069,7 +4069,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 50.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.62
   infill_speed: 100.0
@@ -4109,7 +4109,7 @@ values:
   solid_infill_speed: 100.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -4180,7 +4180,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 145.0
@@ -4197,7 +4197,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.62
   infill_speed: 250.0
@@ -4237,7 +4237,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -4309,7 +4309,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 145.0
@@ -4326,7 +4326,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.62
   infill_speed: 160.0
@@ -4366,7 +4366,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -4438,7 +4438,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 90.0
@@ -4455,7 +4455,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 50.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.82
   infill_speed: 100.0
@@ -4495,7 +4495,7 @@ values:
   solid_infill_speed: 100.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -4566,7 +4566,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -4583,7 +4583,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.82
   infill_speed: 250.0
@@ -4623,7 +4623,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -4695,7 +4695,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -4712,7 +4712,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.82
   infill_speed: 160.0
@@ -4752,7 +4752,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -4824,7 +4824,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 85.0
@@ -4841,7 +4841,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 85.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.45
   infill_speed: 95.0
@@ -4881,7 +4881,7 @@ values:
   solid_infill_speed: 95.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -4952,7 +4952,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -4969,7 +4969,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.45
   infill_speed: 250.0
@@ -5009,7 +5009,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -5081,7 +5081,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.15
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.45
   external_perimeter_speed: 145.0
@@ -5098,7 +5098,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.45
   infill_speed: 160.0
@@ -5138,7 +5138,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -5210,7 +5210,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 75.0
@@ -5227,7 +5227,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 50.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.62
   infill_speed: 100.0
@@ -5267,7 +5267,7 @@ values:
   solid_infill_speed: 85.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -5338,7 +5338,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 145.0
@@ -5355,7 +5355,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.62
   infill_speed: 250.0
@@ -5395,7 +5395,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -5467,7 +5467,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 145.0
@@ -5484,7 +5484,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.62
   infill_speed: 160.0
@@ -5524,7 +5524,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -5596,7 +5596,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 75.0
@@ -5613,7 +5613,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 50.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.62
   infill_speed: 100.0
@@ -5653,7 +5653,7 @@ values:
   solid_infill_speed: 85.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -5724,7 +5724,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 145.0
@@ -5741,7 +5741,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.62
   infill_speed: 250.0
@@ -5781,7 +5781,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -5853,7 +5853,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 145.0
@@ -5870,7 +5870,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.62
   infill_speed: 160.0
@@ -5910,7 +5910,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -5982,7 +5982,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 75.0
@@ -5999,7 +5999,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 50.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.82
   infill_speed: 100.0
@@ -6039,7 +6039,7 @@ values:
   solid_infill_speed: 85.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -6110,7 +6110,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -6127,7 +6127,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.82
   infill_speed: 250.0
@@ -6167,7 +6167,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -6239,7 +6239,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -6256,7 +6256,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.82
   infill_speed: 160.0
@@ -6296,7 +6296,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -6368,7 +6368,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 75.0
@@ -6385,7 +6385,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 50.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.82
   infill_speed: 100.0
@@ -6425,7 +6425,7 @@ values:
   solid_infill_speed: 85.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -6496,7 +6496,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -6513,7 +6513,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.82
   infill_speed: 250.0
@@ -6553,7 +6553,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -6625,7 +6625,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -6642,7 +6642,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.82
   infill_speed: 160.0
@@ -6682,7 +6682,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -6754,7 +6754,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 75.0
@@ -6771,7 +6771,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 50.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.82
   infill_speed: 100.0
@@ -6811,7 +6811,7 @@ values:
   solid_infill_speed: 85.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -6882,7 +6882,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -6899,7 +6899,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.82
   infill_speed: 250.0
@@ -6939,7 +6939,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -7011,7 +7011,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -7028,7 +7028,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.82
   infill_speed: 160.0
@@ -7068,7 +7068,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -7140,7 +7140,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 75.0
@@ -7157,7 +7157,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 50.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.82
   infill_speed: 100.0
@@ -7197,7 +7197,7 @@ values:
   solid_infill_speed: 85.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -7268,7 +7268,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -7285,7 +7285,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.82
   infill_speed: 250.0
@@ -7325,7 +7325,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -7397,7 +7397,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -7414,7 +7414,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.82
   infill_speed: 160.0
@@ -7454,7 +7454,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -7526,7 +7526,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 75.0
@@ -7543,7 +7543,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 50.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.82
   infill_speed: 100.0
@@ -7583,7 +7583,7 @@ values:
   solid_infill_speed: 85.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -7654,7 +7654,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -7671,7 +7671,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.82
   infill_speed: 250.0
@@ -7711,7 +7711,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -7783,7 +7783,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -7800,7 +7800,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.82
   infill_speed: 160.0
@@ -7840,7 +7840,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -7912,7 +7912,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 75.0
@@ -7929,7 +7929,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 50.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.62
   infill_speed: 100.0
@@ -7969,7 +7969,7 @@ values:
   solid_infill_speed: 85.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -8040,7 +8040,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 145.0
@@ -8057,7 +8057,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.62
   infill_speed: 250.0
@@ -8097,7 +8097,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -8169,7 +8169,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.62
   external_perimeter_speed: 145.0
@@ -8186,7 +8186,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.62
   infill_speed: 160.0
@@ -8226,7 +8226,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -8298,7 +8298,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 75.0
@@ -8315,7 +8315,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 50.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 1100.0
   infill_extrusion_width: 0.82
   infill_speed: 100.0
@@ -8355,7 +8355,7 @@ values:
   solid_infill_speed: 85.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.12
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -8426,7 +8426,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -8443,7 +8443,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 250.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 10000.0
   infill_extrusion_width: 0.82
   infill_speed: 250.0
@@ -8483,7 +8483,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -8555,7 +8555,7 @@ values:
   draft_shield: "disabled"
   elefant_foot_compensation: 0.1
   enable_dynamic_overhang_speeds: true
-  ensure_vertical_shell_thickness: "1"
+  ensure_vertical_shell_thickness: "enabled"
   external_perimeter_acceleration: 1000.0
   external_perimeter_extrusion_width: 0.82
   external_perimeter_speed: 145.0
@@ -8572,7 +8572,7 @@ values:
   gap_fill_enabled: false
   gap_fill_speed: 160.0
   gcode_comments: false
-  gcode_label_objects: "1"
+  gcode_label_objects: "octoprint"
   infill_acceleration: 2000.0
   infill_extrusion_width: 0.82
   infill_speed: 160.0
@@ -8612,7 +8612,7 @@ values:
   solid_infill_speed: 160.0
   spiral_vase: false
   standby_temperature_delta: -45
-  support_material: "0"
+  support_material: "none"
   support_material_bottom_contact_distance: 0.0
   support_material_bottom_interface_layers: 3
   support_material_buildplate_only: true
@@ -8726,7 +8726,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.2
   support_material_extrusion_width: 0.42
@@ -8824,7 +8824,7 @@ values:
   solid_infill_speed: 200.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.2
   support_material_extrusion_width: 0.42
@@ -8921,7 +8921,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.08
   support_material_extrusion_width: 0.42
@@ -9018,7 +9018,7 @@ values:
   solid_infill_speed: 180.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.12
   support_material_extrusion_width: 0.42
@@ -9115,7 +9115,7 @@ values:
   solid_infill_speed: 250.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.16
   support_material_extrusion_width: 0.42
@@ -9212,7 +9212,7 @@ values:
   solid_infill_speed: 230.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.2
   support_material_extrusion_width: 0.42
@@ -9309,7 +9309,7 @@ values:
   solid_infill_speed: 200.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.2
   support_material_extrusion_width: 0.42
@@ -9407,7 +9407,7 @@ values:
   solid_infill_speed: 180.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.12
   support_material_extrusion_width: 0.42
@@ -9504,7 +9504,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.08
   support_material_extrusion_width: 0.22
@@ -9600,7 +9600,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.1
   support_material_extrusion_width: 0.22
@@ -9696,7 +9696,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.12
   support_material_extrusion_width: 0.22
@@ -9792,7 +9792,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.18
   support_material_extrusion_width: 0.62
@@ -9888,7 +9888,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.2
   support_material_extrusion_width: 0.62
@@ -9984,7 +9984,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.2
   support_material_extrusion_width: 0.62
@@ -10080,7 +10080,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.2
   support_material_extrusion_width: 0.82
@@ -10176,7 +10176,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.2
   support_material_extrusion_width: 0.82
@@ -10272,7 +10272,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.2
   support_material_extrusion_width: 0.82
@@ -10368,7 +10368,7 @@ values:
   solid_infill_speed: 150.0
   spiral_vase: false
   standby_temperature_delta: -150
-  support_material: "0"
+  support_material: "none"
   support_material_buildplate_only: false
   support_material_contact_distance: 0.2
   support_material_extrusion_width: 0.82

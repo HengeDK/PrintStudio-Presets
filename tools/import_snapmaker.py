@@ -324,6 +324,33 @@ def parse_typed_value(text: str, type_name: str):
     return [convert_scalar(item, inner) for item in items]
 
 
+def normalize_legacy(key: str, text: str, values: dict[str, str]) -> str:
+    """Apply the same legacy value migrations as PrintConfigDef::handle_legacy()."""
+    if key == "gcode_flavor":
+        if text == "makerbot":
+            return "makerware"
+        if text == "marlinfirmware":
+            return "marlin2"
+    elif key == "draft_shield" and text in ("0", "1"):
+        return "enabled" if text == "1" else "disabled"
+    elif key == "gcode_label_objects" and text in ("0", "1"):
+        # Was a bool: 0 = nothing, 1 = OctoPrint comments.
+        return "octoprint" if text == "1" else "disabled"
+    elif key == "ensure_vertical_shell_thickness":
+        if text == "1":
+            return "enabled"
+        if text == "0" or text not in ("disabled", "partial", "enabled"):
+            return "partial"
+    elif key == "support_material" and text in ("0", "1"):
+        # Since PrintStudio 3 support_material is one enum replacing support_material + _auto.
+        if text == "0":
+            return "none"
+        return "enforcers_only" if values.get("support_material_auto", "1").strip() == "0" else "everywhere"
+    elif key in ("top_fill_pattern", "bottom_fill_pattern", "fill_pattern") and text == "monotonous":
+        return "monotonic"
+    return text
+
+
 def config_values(
     values: dict[str, str],
     defs: dict[str, dict[str, str]],
@@ -347,8 +374,14 @@ def config_values(
         if len(text) >= 2 and text[0] == '"' and text[-1] == '"':
             # Legacy INI quotes string values such as g-code templates.
             text = text[1:-1]
+        text = normalize_legacy(key, text, values)
         try:
-            result[key] = parse_typed_value(text, definition["type"])
+            if key == "thumbnails":
+                # PresetValue stores a scalar "300x300" as Vec2d, so always emit the
+                # thumbnail list as a sequence; it is joined into the string config item.
+                result[key] = [item.strip() for item in text.split(",") if item.strip()]
+            else:
+                result[key] = parse_typed_value(text, definition["type"])
         except (ValueError, ZeroDivisionError):
             errors += 1
     return result, unknown, errors
