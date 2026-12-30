@@ -62,10 +62,15 @@ raw.githubusercontent.com.
 
 ## Included vendors
 
-- **Snapmaker 1.0.2** — 19 printer models (J1, A250/A350 kits, Artisan, U1), 76 printer
+- **Snapmaker 1.0.3** — 19 printer models (J1, A250/A350 kits, Artisan, U1), 76 printer
   configurations, 86 print presets, 76 tool_print presets and 14 filament presets, converted
   from `E:\PrintStudio_Super\resources\profiles\bundled\Snapmaker.ini` (SuperSlicer/Orca INI
-  format, Orca-derived Snapmaker profiles by macdylan) plus the bundled Snapmaker U1 assets.
+  format, Orca-derived Snapmaker profiles by macdylan).
+- Bed models, bed textures and thumbnails are taken from
+  `E:\PrusaSlicer-makerworld\resources\profiles\Snapmaker` and the PrintStudio_Super
+  `Snapmaker` folder (U1). The U1 bed STL is translated -0.08 mm in Z so its top surface
+  stays below PrintStudio 3's textured plate quad; otherwise the solid U1 plate hides the
+  "snapmaker" bed texture from above and the name only shows on the underside.
 
 ### Re-running the Snapmaker conversion
 

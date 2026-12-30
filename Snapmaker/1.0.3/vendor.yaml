@@ -1,7 +1,7 @@
 kind: "vendor"
 id: "Snapmaker"
 name: "Snapmaker"
-version: "1.0.2"
+version: "1.0.3"
 features:
   printer:
     multi_extruder:
@@ -21,6 +21,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker J1_bed.stl"
+  bed_texture: "Snapmaker J1_texture.svg"
+  thumbnail: "Snapmaker J1_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -33,6 +37,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker J1_bed.stl"
+  bed_texture: "Snapmaker J1_texture.svg"
+  thumbnail: "Snapmaker J1_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -45,6 +53,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker J1_bed.stl"
+  bed_texture: "Snapmaker J1_texture.svg"
+  thumbnail: "Snapmaker J1_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -57,6 +69,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker J1_bed.stl"
+  bed_texture: "Snapmaker J1_texture.svg"
+  thumbnail: "Snapmaker J1_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -66,6 +82,10 @@ model:
   base_model: "Snapmaker A250"
   model: "Snapmaker A250"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -75,6 +95,10 @@ model:
   base_model: "Snapmaker A250"
   model: "Snapmaker A250"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -84,6 +108,10 @@ model:
   base_model: "Snapmaker A250"
   model: "Snapmaker A250"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -93,6 +121,10 @@ model:
   base_model: "Snapmaker A250"
   model: "Snapmaker A250"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -102,6 +134,10 @@ model:
   base_model: "Snapmaker A350"
   model: "Snapmaker A350"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -111,6 +147,10 @@ model:
   base_model: "Snapmaker A350"
   model: "Snapmaker A350"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -120,6 +160,10 @@ model:
   base_model: "Snapmaker A350"
   model: "Snapmaker A350"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -129,6 +173,10 @@ model:
   base_model: "Snapmaker A350"
   model: "Snapmaker A350"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -141,6 +189,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -153,6 +205,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -165,6 +221,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -177,6 +237,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -189,6 +253,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -201,6 +269,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -213,6 +285,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -225,6 +301,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -234,6 +314,10 @@ model:
   base_model: "Snapmaker A250 QSKit"
   model: "Snapmaker A250 QSKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250 QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -243,6 +327,10 @@ model:
   base_model: "Snapmaker A250 QSKit"
   model: "Snapmaker A250 QSKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250 QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -252,6 +340,10 @@ model:
   base_model: "Snapmaker A250 QSKit"
   model: "Snapmaker A250 QSKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250 QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -261,6 +353,10 @@ model:
   base_model: "Snapmaker A250 QSKit"
   model: "Snapmaker A250 QSKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250 QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -270,6 +366,10 @@ model:
   base_model: "Snapmaker A350 QSKit"
   model: "Snapmaker A350 QSKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350 QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -279,6 +379,10 @@ model:
   base_model: "Snapmaker A350 QSKit"
   model: "Snapmaker A350 QSKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350 QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -288,6 +392,10 @@ model:
   base_model: "Snapmaker A350 QSKit"
   model: "Snapmaker A350 QSKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350 QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -297,6 +405,10 @@ model:
   base_model: "Snapmaker A350 QSKit"
   model: "Snapmaker A350 QSKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350 QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -306,6 +418,10 @@ model:
   base_model: "Snapmaker A250 BKit"
   model: "Snapmaker A250 BKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250 BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -315,6 +431,10 @@ model:
   base_model: "Snapmaker A250 BKit"
   model: "Snapmaker A250 BKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250 BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -324,6 +444,10 @@ model:
   base_model: "Snapmaker A250 BKit"
   model: "Snapmaker A250 BKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250 BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -333,6 +457,10 @@ model:
   base_model: "Snapmaker A250 BKit"
   model: "Snapmaker A250 BKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250 BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -342,6 +470,10 @@ model:
   base_model: "Snapmaker A350 BKit"
   model: "Snapmaker A350 BKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350 BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -351,6 +483,10 @@ model:
   base_model: "Snapmaker A350 BKit"
   model: "Snapmaker A350 BKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350 BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -360,6 +496,10 @@ model:
   base_model: "Snapmaker A350 BKit"
   model: "Snapmaker A350 BKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350 BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -369,6 +509,10 @@ model:
   base_model: "Snapmaker A350 BKit"
   model: "Snapmaker A350 BKit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350 BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -378,6 +522,10 @@ model:
   base_model: "Snapmaker A250 QS+B Kit"
   model: "Snapmaker A250 QS+B Kit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250 QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -387,6 +535,10 @@ model:
   base_model: "Snapmaker A250 QS+B Kit"
   model: "Snapmaker A250 QS+B Kit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250 QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -396,6 +548,10 @@ model:
   base_model: "Snapmaker A250 QS+B Kit"
   model: "Snapmaker A250 QS+B Kit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250 QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -405,6 +561,10 @@ model:
   base_model: "Snapmaker A250 QS+B Kit"
   model: "Snapmaker A250 QS+B Kit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250_texture.svg"
+  thumbnail: "Snapmaker A250 QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -414,6 +574,10 @@ model:
   base_model: "Snapmaker A350 QS+B Kit"
   model: "Snapmaker A350 QS+B Kit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350 QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -423,6 +587,10 @@ model:
   base_model: "Snapmaker A350 QS+B Kit"
   model: "Snapmaker A350 QS+B Kit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350 QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -432,6 +600,10 @@ model:
   base_model: "Snapmaker A350 QS+B Kit"
   model: "Snapmaker A350 QS+B Kit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350 QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -441,6 +613,10 @@ model:
   base_model: "Snapmaker A350 QS+B Kit"
   model: "Snapmaker A350 QS+B Kit"
 tool_count: 1
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350_texture.svg"
+  thumbnail: "Snapmaker A350 QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -453,6 +629,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -465,6 +645,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -477,6 +661,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -489,6 +677,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -501,6 +693,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -513,6 +709,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -525,6 +725,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -537,6 +741,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual QSKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -549,6 +757,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -561,6 +773,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -573,6 +789,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -585,6 +805,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -597,6 +821,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -609,6 +837,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -621,6 +853,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -633,6 +869,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual BKit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -645,6 +885,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -657,6 +901,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -669,6 +917,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -681,6 +933,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A250_bed.stl"
+  bed_texture: "Snapmaker A250 Dual_texture.svg"
+  thumbnail: "Snapmaker A250 Dual QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -693,6 +949,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -705,6 +965,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -717,6 +981,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -729,6 +997,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker A350_bed.stl"
+  bed_texture: "Snapmaker A350 Dual_texture.svg"
+  thumbnail: "Snapmaker A350 Dual QS+B Kit_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -741,6 +1013,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker Artisan_bed.stl"
+  bed_texture: "Snapmaker Artisan_texture.svg"
+  thumbnail: "Snapmaker Artisan_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -753,6 +1029,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker Artisan_bed.stl"
+  bed_texture: "Snapmaker Artisan_texture.svg"
+  thumbnail: "Snapmaker Artisan_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -765,6 +1045,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker Artisan_bed.stl"
+  bed_texture: "Snapmaker Artisan_texture.svg"
+  thumbnail: "Snapmaker Artisan_cover.png"
 ---
 kind: "printer"
 technology: "FFF"
@@ -777,6 +1061,10 @@ tool_count: 2
 features:
   multi_extruder:
     default: true
+visual:
+  bed_model: "Snapmaker Artisan_bed.stl"
+  bed_texture: "Snapmaker Artisan_texture.svg"
+  thumbnail: "Snapmaker Artisan_cover.png"
 ---
 kind: "printer"
 technology: "FFF"

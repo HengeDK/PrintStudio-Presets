@@ -35,12 +35,23 @@ import configparser
 import json
 import re
 import shutil
+import struct
 from collections import defaultdict
 from pathlib import Path
 
 VENDOR_ID = "Snapmaker"
 VENDOR_NAME = "Snapmaker"
-VENDOR_VERSION = "1.0.2"
+VENDOR_VERSION = "1.0.3"
+DEFAULT_ASSET_DIRS = [
+    r"E:\PrusaSlicer-makerworld\resources\profiles\Snapmaker",
+    r"E:\PrintStudio_Super\resources\profiles\bundled\Snapmaker",
+]
+# PrintStudio 3 draws the textured plate quad 25 um above the bed model origin plane.
+# The U1 bed STL has its top at +0.05 mm and a solid footprint, so it covers the texture
+# from above. Lower it by the same 0.08 mm SuperSlicer used for U1; top becomes -0.03 mm.
+STL_Z_TRANSLATIONS = {
+    "Snapmaker U1_bed.stl": -0.08,
+}
 NOZZLES = ["0.2", "0.4", "0.6", "0.8"]
 SHEET_ID = "snapmaker"
 META_SKIP = {
@@ -455,10 +466,38 @@ def printer_section_name(model: str, variant: str) -> str:
     return f"{model} ({variant} nozzle)"
 
 
+def find_asset(asset: str, asset_dirs: list[Path]) -> Path | None:
+    for directory in asset_dirs:
+        candidate = directory / asset
+        if candidate.is_file():
+            return candidate
+    return None
+
+
+def translate_binary_stl_z(path: Path, delta_z: float) -> None:
+    """Translate all vertices of a binary STL along Z (normals stay valid)."""
+    data = bytearray(path.read_bytes())
+    if len(data) < 84:
+        raise ValueError(f"Not a binary STL: {path}")
+    count = struct.unpack_from("<I", data, 80)[0]
+    if len(data) != 84 + count * 50:
+        raise ValueError(f"Not a binary STL: {path}")
+    offset = 84
+    for _ in range(count):
+        for vertex in range(3):
+            z_offset = offset + 12 + vertex * 12 + 8
+            x, y, z = struct.unpack_from("<3f", data, z_offset - 8)
+            struct.pack_into("<3f", data, z_offset - 8, x, y, z + delta_z)
+        offset += 50
+    message = f"PrintStudio: U1 bed lowered {delta_z:+.2f} mm for texture clearance".encode("ascii")
+    data[:80] = message.ljust(80, b"\0")[:80]
+    path.write_bytes(data)
+
+
 def convert(args: argparse.Namespace) -> int:
     ini_path = Path(args.ini)
     source_root = Path(args.source_root)
-    assets_dir = Path(args.assets_dir) if args.assets_dir else None
+    asset_dirs = [Path(d) for d in (args.assets_dir or DEFAULT_ASSET_DIRS)]
     out_dir = Path(args.out)
     if not out_dir.is_absolute():
         out_dir = Path(__file__).resolve().parent.parent / out_dir
@@ -517,7 +556,7 @@ def convert(args: argparse.Namespace) -> int:
             ("thumbnail", "thumbnail"),
         ):
             asset = model_def.get(old_key, "").strip()
-            if asset and assets_dir and (assets_dir / asset).is_file():
+            if asset and find_asset(asset, asset_dirs):
                 visual[new_key] = asset
 
         model_info[model] = {
@@ -529,16 +568,20 @@ def convert(args: argparse.Namespace) -> int:
             "model_def": model_def,
         }
 
-    # Copy the assets that exist next to the INI.
+    # Copy the referenced bed models, textures and thumbnails from the asset directories.
     assets_out.mkdir(parents=True, exist_ok=True)
     copied_assets = set()
     for info in model_info.values():
         for asset in info["visual"].values():
             if asset in copied_assets:
                 continue
-            if assets_dir and (assets_dir / asset).is_file():
-                shutil.copyfile(assets_dir / asset, assets_out / asset)
-                copied_assets.add(asset)
+            source = find_asset(asset, asset_dirs)
+            if source is None:
+                continue
+            shutil.copyfile(source, assets_out / asset)
+            if asset in STL_Z_TRANSLATIONS:
+                translate_binary_stl_z(assets_out / asset, STL_Z_TRANSLATIONS[asset])
+            copied_assets.add(asset)
 
     # ---- vendor.yaml documents --------------------------------------------------------
     vendor_docs: list[dict] = []
@@ -767,10 +810,12 @@ def main() -> int:
     )
     parser.add_argument(
         "--assets-dir",
-        default=r"E:\PrintStudio_Super\resources\profiles\bundled\Snapmaker",
+        action="append",
+        help="Directory with Snapmaker assets; may be repeated. Defaults to the "
+        "PrusaSlicer-makerworld folder followed by the PrintStudio_Super U1 folder.",
     )
     parser.add_argument("--source-root", default=r"E:\PrintStudio\source")
-    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.2")
+    parser.add_argument("--out", default=r"vendors\Snapmaker\1.0.3")
     parser.add_argument("--verbose", action="store_true")
     return convert(parser.parse_args())
 

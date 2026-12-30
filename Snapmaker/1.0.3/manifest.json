@@ -1,0 +1,146 @@
+[
+    {
+        "filename": "assets/Snapmaker A250 BKit_cover.png",
+        "filehash": "3DD222F7C6C7C7170CA66C575F712A6CFA130F8725E7ACDD47CD81CAD902087D"
+    },
+    {
+        "filename": "assets/Snapmaker A250 Dual BKit_cover.png",
+        "filehash": "346ACD08CD69F418D20A933624A0A79E02D22EEBE1C64F377940B746ED209202"
+    },
+    {
+        "filename": "assets/Snapmaker A250 Dual QS+B Kit_cover.png",
+        "filehash": "72DD93730A909FFD867747FBC5FC617AAE6D8420AEDC394BED885BB29F2A21A5"
+    },
+    {
+        "filename": "assets/Snapmaker A250 Dual QSKit_cover.png",
+        "filehash": "5963DF90500EBD367E117A5CF335254B13806F7361C99C327417FA7644D07BB1"
+    },
+    {
+        "filename": "assets/Snapmaker A250 Dual_cover.png",
+        "filehash": "C8409A0DF6601510A633D5C0902B0C4AE04E49FA0EB8B23B9AE280A3C000AE7A"
+    },
+    {
+        "filename": "assets/Snapmaker A250 Dual_texture.svg",
+        "filehash": "2D03783165AB373DAED089CA7A7143734613689A5E86B7DED3873B785F52BB67"
+    },
+    {
+        "filename": "assets/Snapmaker A250 QS+B Kit_cover.png",
+        "filehash": "B79450D6CF4B35C5B86B4A2C798E23480DBB6C0BF8161961F2339A9CDB55711C"
+    },
+    {
+        "filename": "assets/Snapmaker A250 QSKit_cover.png",
+        "filehash": "50B47F7C4F08F1BADD9F9E09E7723179B345E1A72926281DFE77135036FEA69A"
+    },
+    {
+        "filename": "assets/Snapmaker A250_bed.stl",
+        "filehash": "EB193E5E789006410F00A5EAEDCBE2CF011BE15A6E75E4B1D78A2C1E922D8E42"
+    },
+    {
+        "filename": "assets/Snapmaker A250_cover.png",
+        "filehash": "E9097C32B8CFE799CEC6B5D367F8E25A3E1FF9245716C7321DDF312E8E69A655"
+    },
+    {
+        "filename": "assets/Snapmaker A250_texture.svg",
+        "filehash": "2374D61D42AD4C4BA15696169449090750CC0D5C557CDD10DB632BCC1B7E0EC2"
+    },
+    {
+        "filename": "assets/Snapmaker A350 BKit_cover.png",
+        "filehash": "F4734F732111F6CD0931DA2E04A68E4385624932371A0F39354B92FA9A71B7E2"
+    },
+    {
+        "filename": "assets/Snapmaker A350 Dual BKit_cover.png",
+        "filehash": "89EF349B945A899A2D61217A7BEB0171629D86A624A19C1E5AA59D974D848D22"
+    },
+    {
+        "filename": "assets/Snapmaker A350 Dual QS+B Kit_cover.png",
+        "filehash": "EC03304E6298B061A58A1897D53810DC3448B333B61E6719800776C13A24CB0B"
+    },
+    {
+        "filename": "assets/Snapmaker A350 Dual QSKit_cover.png",
+        "filehash": "C8E1854F34825E41097736BB650AAAE6B61DC6190D1422C0D15001AF7AB3DFF5"
+    },
+    {
+        "filename": "assets/Snapmaker A350 Dual_cover.png",
+        "filehash": "0F9A84907688186D8EFFECBCF508D05A6DB6A6F221788AC27399A6F2132E4A83"
+    },
+    {
+        "filename": "assets/Snapmaker A350 Dual_texture.svg",
+        "filehash": "865AB5E3A0605D4091C2E906994D64219E5865B1DA4B087B26F3EFAB34405902"
+    },
+    {
+        "filename": "assets/Snapmaker A350 QS+B Kit_cover.png",
+        "filehash": "B62818997A63BADA3DDA44523320517695C010D4AAF25F45FEC9D0E106BF5981"
+    },
+    {
+        "filename": "assets/Snapmaker A350 QSKit_cover.png",
+        "filehash": "97E2B50F8433C7CE7576A83A4CBAA096D3A8907BE35ABB5A2B5D1A96D260CB01"
+    },
+    {
+        "filename": "assets/Snapmaker A350_bed.stl",
+        "filehash": "0DB628EE7AD58B9A8AE59864880B76024085953949FC5051FE142E2B87B4C4FF"
+    },
+    {
+        "filename": "assets/Snapmaker A350_cover.png",
+        "filehash": "1D2D1A14B45664CC1DCB7FA327BE2063F42C46D7EA4016DBDF774F38B9A0168D"
+    },
+    {
+        "filename": "assets/Snapmaker A350_texture.svg",
+        "filehash": "F2E55591129AF577B47A3B1448095C864FDBE89A631AD9C5780FE4AFC1BAB4EB"
+    },
+    {
+        "filename": "assets/Snapmaker Artisan_bed.stl",
+        "filehash": "8374513A45BCB1799F06C16D7DD36857909F7D96ECB567C830897596D4C25986"
+    },
+    {
+        "filename": "assets/Snapmaker Artisan_cover.png",
+        "filehash": "BEEAEC812CF3E0A4CB6EBF3A9664454B92FFD4E9AC128788B87FC7458C2169BA"
+    },
+    {
+        "filename": "assets/Snapmaker Artisan_texture.svg",
+        "filehash": "2B70F300924F785EBDC6F93723490910668AF6E64C640FCB38860BC7ECBD5F09"
+    },
+    {
+        "filename": "assets/Snapmaker J1_bed.stl",
+        "filehash": "019F685CD15FFA8606322496C658C3E64401B3775913451009F17F181D72CC95"
+    },
+    {
+        "filename": "assets/Snapmaker J1_cover.png",
+        "filehash": "A8FEC73C5F3DE062B66B1FFF4DB87FD6128ED7F9B84B0593F8E9A2E159AA12E5"
+    },
+    {
+        "filename": "assets/Snapmaker J1_texture.svg",
+        "filehash": "DD4C5DE00A7D471ECB299788BE19C4D94E9C60D8A5096B02BEA2A4FBCF655E2C"
+    },
+    {
+        "filename": "assets/Snapmaker U1_bed.stl",
+        "filehash": "8E6B59CF0F537B6F643DB5B1FFC33C1ACA0044925C89F042D7DF30426219DBCA"
+    },
+    {
+        "filename": "assets/Snapmaker U1_cover.png",
+        "filehash": "80180B4F46225D03A3E3D1C840FCE3906892EE217DD90FAF8EE4AEDCFC25C412"
+    },
+    {
+        "filename": "assets/Snapmaker U1_texture.svg",
+        "filehash": "E6179A0E28C48C12BA5713314C9B6AEC69E5FA4F43C010584092FF72C38280A3"
+    },
+    {
+        "filename": "preset-filament-snapmaker.yaml",
+        "filehash": "877DD1C98EDA04600A95FC6D00B39929C2042048F1DADECE7E2C6890E516D506"
+    },
+    {
+        "filename": "preset-print-snapmaker.yaml",
+        "filehash": "6B1E2F51A06BA4DBE26487C6B72FF2BEE05FB18513AEF4E5067666CF146DF0E5"
+    },
+    {
+        "filename": "preset-printer-snapmaker.yaml",
+        "filehash": "4458E540B296241A14FA3E7B867873C74DE7CCF28B21A4ADCD202D77CD59EF49"
+    },
+    {
+        "filename": "preset-tool-snapmaker.yaml",
+        "filehash": "D1AEC27D97AA3320059989A8187795FBD676B157CF0B681A875B1DC5F413277A"
+    },
+    {
+        "filename": "vendor.yaml",
+        "filehash": "675702C02CDAE700ADFA59D50B9352097440FF773CEEDBF0EE7FF8EF486F093E"
+    }
+]
