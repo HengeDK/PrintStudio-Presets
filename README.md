@@ -67,11 +67,28 @@ raw.githubusercontent.com.
   from `E:\PrintStudio_Super\resources\profiles\bundled\Snapmaker.ini` (SuperSlicer/Orca INI
   format, Orca-derived Snapmaker profiles by macdylan). U1 print presets disable PrusaSlicer's
   separate front-edge MM priming lines, since the U1 start G-code primes all toolheads itself.
+- **Craftbot 1.0.0** - 8 printer models (Craftbot 3, Plus Pro, XL, Flow, Flow XL, Flow IDEX,
+  Flow IDEX XL, Flow WIDE XL), 32 printer configurations, 60 print presets, 12 tool_print
+  presets (for the two-tool printers Craftbot 3, Flow IDEX and Flow IDEX XL) and 25 filament
+  presets, converted from
+  `E:\SuperSlicer-3x\resources\profiles\Craftbot.ini` (SuperSlicer 3x SuperSlicer-format INI)
+  with `tools/import_craftbot.py`. The Flow IDEX models are two-tool printers; their
+  `tool_print`/prime settings keep the shared head work area in mind. Bed models, SVG
+  textures and cover images are copied from `E:\SuperSlicer-3x\resources\profiles\Craftbot`.
+  Craftbot printers use the Craftbot FlowAdmin print host (username/password, upload to
+  `/remoteupload`, optional `/remotestartprint`) and Craftbot firmware G-code fixes.
 - Bed models, bed textures and thumbnails are taken from
   `E:\PrusaSlicer-makerworld\resources\profiles\Snapmaker` and the PrintStudio_Super
   `Snapmaker` folder (U1). The U1 bed STL is translated -0.08 mm in Z so its top surface
   stays below PrintStudio 3's textured plate quad; otherwise the solid U1 plate hides the
   "snapmaker" bed texture from above and the name only shows on the underside.
+
+### Re-running the Craftbot conversion
+
+```powershell
+C:\Python313\python.exe tools\import_craftbot.py --verbose
+C:\Python313\python.exe tools\build_repo.py
+```
 
 ### Re-running the Snapmaker conversion
 

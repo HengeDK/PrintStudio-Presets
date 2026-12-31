@@ -1,0 +1,749 @@
+kind: "filament"
+id: "Craftbot Generic ABS"
+name: "Craftbot Generic ABS"
+values:
+  bed_temperature: 110
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.926
+  fan_below_layer_time: 100
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 20.0
+  filament_density: 1.04
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 12.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "ABS"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 110
+  first_layer_temperature: 250
+  full_fan_speed_layer: 3
+  max_fan_speed: 30
+  min_fan_speed: 20
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 3
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 250
+---
+kind: "filament"
+id: "Craftbot Generic ABS 0.25 nozzle"
+name: "Craftbot Generic ABS 0.25 nozzle"
+values:
+  bed_temperature: 110
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.926
+  fan_below_layer_time: 100
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 20.0
+  filament_density: 1.04
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 3.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "ABS"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 110
+  first_layer_temperature: 250
+  full_fan_speed_layer: 3
+  max_fan_speed: 30
+  min_fan_speed: 20
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 3
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 250
+---
+kind: "filament"
+id: "Craftbot Generic ASA"
+name: "Craftbot Generic ASA"
+values:
+  bed_temperature: 100
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.93
+  fan_below_layer_time: 100
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 30.0
+  filament_density: 1.05
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 12.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "ASA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 100
+  first_layer_temperature: 255
+  full_fan_speed_layer: 3
+  max_fan_speed: 20
+  min_fan_speed: 15
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 3
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 255
+---
+kind: "filament"
+id: "Craftbot Generic ASA 0.25 nozzle"
+name: "Craftbot Generic ASA 0.25 nozzle"
+values:
+  bed_temperature: 100
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.93
+  fan_below_layer_time: 100
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 30.0
+  filament_density: 1.05
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 3.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "ASA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 100
+  first_layer_temperature: 255
+  full_fan_speed_layer: 3
+  max_fan_speed: 20
+  min_fan_speed: 15
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 3
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 255
+---
+kind: "filament"
+id: "Craftbot Generic PA"
+name: "Craftbot Generic PA"
+values:
+  bed_temperature: 95
+  disable_fan_first_layers: 4
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.97
+  fan_below_layer_time: 4
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 40.0
+  filament_density: 1.05
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 8.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 95
+  first_layer_temperature: 260
+  full_fan_speed_layer: 4
+  max_fan_speed: 60
+  min_fan_speed: 0
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 2
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 260
+---
+kind: "filament"
+id: "Craftbot Generic PA 0.25 nozzle"
+name: "Craftbot Generic PA 0.25 nozzle"
+values:
+  bed_temperature: 95
+  disable_fan_first_layers: 4
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.97
+  fan_below_layer_time: 4
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 40.0
+  filament_density: 1.05
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 3.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 95
+  first_layer_temperature: 260
+  full_fan_speed_layer: 4
+  max_fan_speed: 60
+  min_fan_speed: 0
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 2
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 260
+---
+kind: "filament"
+id: "Craftbot Generic PA-CF"
+name: "Craftbot Generic PA-CF"
+values:
+  bed_temperature: 95
+  disable_fan_first_layers: 4
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.97
+  fan_below_layer_time: 4
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 55.0
+  filament_density: 1.05
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 6.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PA-CF"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 95
+  first_layer_temperature: 260
+  full_fan_speed_layer: 4
+  max_fan_speed: 60
+  min_fan_speed: 0
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 2
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 260
+---
+kind: "filament"
+id: "Craftbot Generic PC"
+name: "Craftbot Generic PC"
+values:
+  bed_temperature: 100
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.94
+  fan_below_layer_time: 30
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 45.0
+  filament_density: 1.21
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 14.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PC"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 100
+  first_layer_temperature: 260
+  full_fan_speed_layer: 3
+  max_fan_speed: 20
+  min_fan_speed: 15
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 4
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 260
+---
+kind: "filament"
+id: "Craftbot Generic PC 0.25 nozzle"
+name: "Craftbot Generic PC 0.25 nozzle"
+values:
+  bed_temperature: 100
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.94
+  fan_below_layer_time: 30
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 45.0
+  filament_density: 1.21
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 3.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PC"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 100
+  first_layer_temperature: 260
+  full_fan_speed_layer: 3
+  max_fan_speed: 20
+  min_fan_speed: 15
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 4
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 260
+---
+kind: "filament"
+id: "Craftbot Generic PETG"
+name: "Craftbot Generic PETG"
+values:
+  bed_temperature: 80
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.95
+  fan_below_layer_time: 30
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 18.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 8.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PETG"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 80
+  first_layer_temperature: 235
+  full_fan_speed_layer: 3
+  max_fan_speed: 50
+  min_fan_speed: 30
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 8
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 235
+---
+kind: "filament"
+id: "Craftbot Generic PETG 0.25 nozzle"
+name: "Craftbot Generic PETG 0.25 nozzle"
+values:
+  bed_temperature: 80
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.95
+  fan_below_layer_time: 30
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 18.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 3.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PETG"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 80
+  first_layer_temperature: 235
+  full_fan_speed_layer: 3
+  max_fan_speed: 50
+  min_fan_speed: 30
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 8
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 235
+---
+kind: "filament"
+id: "Craftbot Generic PETG-CF"
+name: "Craftbot Generic PETG-CF"
+values:
+  bed_temperature: 80
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.95
+  fan_below_layer_time: 30
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 35.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 6.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PETG-CF"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 80
+  first_layer_temperature: 235
+  full_fan_speed_layer: 3
+  max_fan_speed: 50
+  min_fan_speed: 30
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 8
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 235
+---
+kind: "filament"
+id: "Craftbot Generic PLA"
+name: "Craftbot Generic PLA"
+values:
+  bed_temperature: 60
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 15.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 12.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PLA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 60
+  first_layer_temperature: 220
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 4
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 220
+---
+kind: "filament"
+id: "Craftbot Generic PLA 0.25 nozzle"
+name: "Craftbot Generic PLA 0.25 nozzle"
+values:
+  bed_temperature: 60
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 15.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 3.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PLA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 60
+  first_layer_temperature: 220
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 4
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 220
+---
+kind: "filament"
+id: "Craftbot Generic PLA Silk"
+name: "Craftbot Generic PLA Silk"
+values:
+  bed_temperature: 60
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 80
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 20.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 6.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PLA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 60
+  first_layer_temperature: 225
+  full_fan_speed_layer: 0
+  max_fan_speed: 80
+  min_fan_speed: 60
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 4
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 225
+---
+kind: "filament"
+id: "Craftbot Generic PLA Silk 0.25 nozzle"
+name: "Craftbot Generic PLA Silk 0.25 nozzle"
+values:
+  bed_temperature: 60
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 80
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 20.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 3.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PLA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 60
+  first_layer_temperature: 225
+  full_fan_speed_layer: 0
+  max_fan_speed: 80
+  min_fan_speed: 60
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 4
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 225
+---
+kind: "filament"
+id: "Craftbot Generic PLA+"
+name: "Craftbot Generic PLA+"
+values:
+  bed_temperature: 60
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 25.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 16.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PLA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 60
+  first_layer_temperature: 220
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 4
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 220
+---
+kind: "filament"
+id: "Craftbot Generic PLA+ 0.25 nozzle"
+name: "Craftbot Generic PLA+ 0.25 nozzle"
+values:
+  bed_temperature: 60
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 25.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 3.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PLA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 60
+  first_layer_temperature: 220
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 4
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 220
+---
+kind: "filament"
+id: "Craftbot Generic PLA-CF"
+name: "Craftbot Generic PLA-CF"
+values:
+  bed_temperature: 65
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 25.0
+  filament_density: 1.24
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 12.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "PLA-CF"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 65
+  first_layer_temperature: 225
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 7
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 220
+---
+kind: "filament"
+id: "Craftbot Generic PVA"
+name: "Craftbot Generic PVA"
+values:
+  bed_temperature: 65
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.95
+  fan_below_layer_time: 100
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 60.0
+  filament_density: 1.25
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 16.0
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: true
+  filament_type: "PVA"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 65
+  first_layer_temperature: 220
+  full_fan_speed_layer: 3
+  max_fan_speed: 80
+  min_fan_speed: 60
+  min_print_speed: 20.0
+  slowdown_below_layer_time: 7
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 220
+---
+kind: "filament"
+id: "Craftbot Generic TPU"
+name: "Craftbot Generic TPU"
+values:
+  bed_temperature: 25
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 1.03
+  fan_below_layer_time: 100
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 25.0
+  filament_density: 1.21
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 1.8
+  filament_minimal_purge_on_wipe_tower: 10.0
+  filament_soluble: false
+  filament_type: "TPU"
+  filament_vendor: "Generic"
+  first_layer_bed_temperature: 25
+  first_layer_temperature: 240
+  full_fan_speed_layer: 3
+  max_fan_speed: 80
+  min_fan_speed: 30
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 4
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 240
+---
+kind: "filament"
+id: "Bambu Lab PLA Basic"
+name: "Bambu Lab PLA Basic"
+values:
+  bed_temperature: 65
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 189.0
+  filament_density: 1.26
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 21.0
+  filament_minimal_purge_on_wipe_tower: 45.0
+  filament_soluble: false
+  filament_type: "PLA"
+  filament_vendor: "Bambu Lab"
+  first_layer_bed_temperature: 68
+  first_layer_temperature: 225
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 4
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 225
+---
+kind: "filament"
+id: "Bambu Lab PLA Matte"
+name: "Bambu Lab PLA Matte"
+values:
+  bed_temperature: 65
+  disable_fan_first_layers: 1
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.98
+  fan_below_layer_time: 100
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 189.0
+  filament_density: 1.32
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 13.0
+  filament_minimal_purge_on_wipe_tower: 45.0
+  filament_soluble: false
+  filament_type: "PLA"
+  filament_vendor: "Bambu Lab"
+  first_layer_bed_temperature: 68
+  first_layer_temperature: 225
+  full_fan_speed_layer: 0
+  max_fan_speed: 100
+  min_fan_speed: 100
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 4
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 225
+---
+kind: "filament"
+id: "Bambu Lab PETG Basic"
+name: "Bambu Lab PETG Basic"
+values:
+  bed_temperature: 80
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.95
+  fan_below_layer_time: 30
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 13.99
+  filament_density: 1.25
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 8.0
+  filament_minimal_purge_on_wipe_tower: 45.0
+  filament_soluble: false
+  filament_type: "PETG"
+  filament_vendor: "Bambu Lab"
+  first_layer_bed_temperature: 80
+  first_layer_temperature: 245
+  full_fan_speed_layer: 3
+  max_fan_speed: 40
+  min_fan_speed: 10
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 12
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 255
+---
+kind: "filament"
+id: "Bambu Lab PETG HF"
+name: "Bambu Lab PETG HF"
+values:
+  bed_temperature: 80
+  disable_fan_first_layers: 3
+  end_filament_gcode: "; filament end gcode \n"
+  extrusion_multiplier: 0.95
+  fan_below_layer_time: 30
+  filament_cooling_final_speed: 0.0
+  filament_cooling_initial_speed: 0.0
+  filament_cooling_moves: 0
+  filament_cost: 15.99
+  filament_density: 1.28
+  filament_diameter: 1.75
+  filament_max_volumetric_speed: 8.0
+  filament_minimal_purge_on_wipe_tower: 45.0
+  filament_soluble: false
+  filament_type: "PETG"
+  filament_vendor: "Bambu Lab"
+  first_layer_bed_temperature: 80
+  first_layer_temperature: 230
+  full_fan_speed_layer: 3
+  max_fan_speed: 40
+  min_fan_speed: 10
+  min_print_speed: 10.0
+  slowdown_below_layer_time: 10
+  start_filament_gcode: "; Filament gcode\n"
+  temperature: 245

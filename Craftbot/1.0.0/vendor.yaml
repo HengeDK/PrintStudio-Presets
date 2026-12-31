@@ -1,0 +1,820 @@
+kind: "vendor"
+id: "Craftbot"
+name: "Craftbot"
+version: "1.0.0"
+features:
+  printer:
+    multi_extruder:
+      default: false
+  tool:
+    nozzle_diameter:
+      default: 0.4
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot 3 (0.25 nozzle)"
+id: "cb_3_025"
+model:
+  base_model: "CB_3"
+  model: "CB_3"
+tool_count: 2
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "Craftbot_3_build_plate.stl"
+  bed_texture: "CB_3_bed_texture.svg"
+  thumbnail: "Craftbot 3_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot 3 (0.4 nozzle)"
+id: "cb_3"
+model:
+  base_model: "CB_3"
+  model: "CB_3"
+tool_count: 2
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "Craftbot_3_build_plate.stl"
+  bed_texture: "CB_3_bed_texture.svg"
+  thumbnail: "Craftbot 3_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot 3 (0.6 nozzle)"
+id: "cb_3_06"
+model:
+  base_model: "CB_3"
+  model: "CB_3"
+tool_count: 2
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "Craftbot_3_build_plate.stl"
+  bed_texture: "CB_3_bed_texture.svg"
+  thumbnail: "Craftbot 3_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot 3 (0.8 nozzle)"
+id: "cb_3_08"
+model:
+  base_model: "CB_3"
+  model: "CB_3"
+tool_count: 2
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "Craftbot_3_build_plate.stl"
+  bed_texture: "CB_3_bed_texture.svg"
+  thumbnail: "Craftbot 3_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow (0.25 nozzle)"
+id: "cb_flow_025"
+model:
+  base_model: "CB_Flow"
+  model: "CB_Flow"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Flow_build_plate.stl"
+  bed_texture: "CB_Flow_bed_texture.svg"
+  thumbnail: "Craftbot Flow_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow (0.4 nozzle)"
+id: "cb_flow"
+model:
+  base_model: "CB_Flow"
+  model: "CB_Flow"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Flow_build_plate.stl"
+  bed_texture: "CB_Flow_bed_texture.svg"
+  thumbnail: "Craftbot Flow_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow (0.6 nozzle)"
+id: "cb_flow_06"
+model:
+  base_model: "CB_Flow"
+  model: "CB_Flow"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Flow_build_plate.stl"
+  bed_texture: "CB_Flow_bed_texture.svg"
+  thumbnail: "Craftbot Flow_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow (0.8 nozzle)"
+id: "cb_flow_08"
+model:
+  base_model: "CB_Flow"
+  model: "CB_Flow"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Flow_build_plate.stl"
+  bed_texture: "CB_Flow_bed_texture.svg"
+  thumbnail: "Craftbot Flow_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow IDEX (0.25 nozzle)"
+id: "cb_flow_idex_025"
+model:
+  base_model: "CB-Flow_IDEX"
+  model: "CB-Flow_IDEX"
+tool_count: 2
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "Craftbot_Flow_IDEX_build_plate.stl"
+  bed_texture: "CB-Flow_IDEX_bed_texture.svg"
+  thumbnail: "Craftbot Flow IDEX_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow IDEX (0.4 nozzle)"
+id: "cb_flow_idex"
+model:
+  base_model: "CB-Flow_IDEX"
+  model: "CB-Flow_IDEX"
+tool_count: 2
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "Craftbot_Flow_IDEX_build_plate.stl"
+  bed_texture: "CB-Flow_IDEX_bed_texture.svg"
+  thumbnail: "Craftbot Flow IDEX_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow IDEX (0.6 nozzle)"
+id: "cb_flow_idex_06"
+model:
+  base_model: "CB-Flow_IDEX"
+  model: "CB-Flow_IDEX"
+tool_count: 2
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "Craftbot_Flow_IDEX_build_plate.stl"
+  bed_texture: "CB-Flow_IDEX_bed_texture.svg"
+  thumbnail: "Craftbot Flow IDEX_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow IDEX (0.8 nozzle)"
+id: "cb_flow_idex_08"
+model:
+  base_model: "CB-Flow_IDEX"
+  model: "CB-Flow_IDEX"
+tool_count: 2
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "Craftbot_Flow_IDEX_build_plate.stl"
+  bed_texture: "CB-Flow_IDEX_bed_texture.svg"
+  thumbnail: "Craftbot Flow IDEX_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow IDEX XL (0.25 nozzle)"
+id: "cb_flow_idex_xl_025"
+model:
+  base_model: "CB-Flow_IDEX_XL"
+  model: "CB-Flow_IDEX_XL"
+tool_count: 2
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "Craftbot_Flow_IDEX_build_plate.stl"
+  bed_texture: "FLOW.svg"
+  thumbnail: "Craftbot Flow IDEX XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow IDEX XL (0.4 nozzle)"
+id: "cb_flow_idex_xl"
+model:
+  base_model: "CB-Flow_IDEX_XL"
+  model: "CB-Flow_IDEX_XL"
+tool_count: 2
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "Craftbot_Flow_IDEX_build_plate.stl"
+  bed_texture: "FLOW.svg"
+  thumbnail: "Craftbot Flow IDEX XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow IDEX XL (0.6 nozzle)"
+id: "cb_flow_idex_xl_06"
+model:
+  base_model: "CB-Flow_IDEX_XL"
+  model: "CB-Flow_IDEX_XL"
+tool_count: 2
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "Craftbot_Flow_IDEX_build_plate.stl"
+  bed_texture: "FLOW.svg"
+  thumbnail: "Craftbot Flow IDEX XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow IDEX XL (0.8 nozzle)"
+id: "cb_flow_idex_xl_08"
+model:
+  base_model: "CB-Flow_IDEX_XL"
+  model: "CB-Flow_IDEX_XL"
+tool_count: 2
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "Craftbot_Flow_IDEX_build_plate.stl"
+  bed_texture: "FLOW.svg"
+  thumbnail: "Craftbot Flow IDEX XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow WIDE XL (0.25 nozzle)"
+id: "cb_flow_wide_xl_025"
+model:
+  base_model: "CB-Flow_WIDE_XL"
+  model: "CB-Flow_WIDE_XL"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Flow_IDEX_build_plate.stl"
+  bed_texture: "CB-Flow_WIDE_XL_bed_texture.svg"
+  thumbnail: "Craftbot Flow Wide XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow WIDE XL (0.4 nozzle)"
+id: "cb_flow_wide_xl"
+model:
+  base_model: "CB-Flow_WIDE_XL"
+  model: "CB-Flow_WIDE_XL"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Flow_IDEX_build_plate.stl"
+  bed_texture: "CB-Flow_WIDE_XL_bed_texture.svg"
+  thumbnail: "Craftbot Flow Wide XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow WIDE XL (0.6 nozzle)"
+id: "cb_flow_wide_xl_06"
+model:
+  base_model: "CB-Flow_WIDE_XL"
+  model: "CB-Flow_WIDE_XL"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Flow_IDEX_build_plate.stl"
+  bed_texture: "CB-Flow_WIDE_XL_bed_texture.svg"
+  thumbnail: "Craftbot Flow Wide XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow WIDE XL (0.8 nozzle)"
+id: "cb_flow_wide_xl_08"
+model:
+  base_model: "CB-Flow_WIDE_XL"
+  model: "CB-Flow_WIDE_XL"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Flow_IDEX_build_plate.stl"
+  bed_texture: "CB-Flow_WIDE_XL_bed_texture.svg"
+  thumbnail: "Craftbot Flow Wide XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow XL (0.25 nozzle)"
+id: "cb_flow_xl_025"
+model:
+  base_model: "CB-Flow_XL"
+  model: "CB-Flow_XL"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Flow_build_plate.stl"
+  bed_texture: "CB-Flow_XL_bed_texture.svg"
+  thumbnail: "Craftbot Flow XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow XL (0.4 nozzle)"
+id: "cb_flow_xl"
+model:
+  base_model: "CB-Flow_XL"
+  model: "CB-Flow_XL"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Flow_build_plate.stl"
+  bed_texture: "CB-Flow_XL_bed_texture.svg"
+  thumbnail: "Craftbot Flow XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow XL (0.6 nozzle)"
+id: "cb_flow_xl_06"
+model:
+  base_model: "CB-Flow_XL"
+  model: "CB-Flow_XL"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Flow_build_plate.stl"
+  bed_texture: "CB-Flow_XL_bed_texture.svg"
+  thumbnail: "Craftbot Flow XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Flow XL (0.8 nozzle)"
+id: "cb_flow_xl_08"
+model:
+  base_model: "CB-Flow_XL"
+  model: "CB-Flow_XL"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Flow_build_plate.stl"
+  bed_texture: "CB-Flow_XL_bed_texture.svg"
+  thumbnail: "Craftbot Flow XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Plus Pro (0.25 nozzle)"
+id: "cb_plus_pro_025"
+model:
+  base_model: "CB_Plus_Pro"
+  model: "CB_Plus_Pro"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Plus_Pro_build_plate.stl"
+  bed_texture: "CB_Plus_Pro_bed_texture.svg"
+  thumbnail: "Craftbot Plus Pro_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Plus Pro (0.4 nozzle)"
+id: "cb_plus_pro"
+model:
+  base_model: "CB_Plus_Pro"
+  model: "CB_Plus_Pro"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Plus_Pro_build_plate.stl"
+  bed_texture: "CB_Plus_Pro_bed_texture.svg"
+  thumbnail: "Craftbot Plus Pro_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Plus Pro (0.6 nozzle)"
+id: "cb_plus_pro_06"
+model:
+  base_model: "CB_Plus_Pro"
+  model: "CB_Plus_Pro"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Plus_Pro_build_plate.stl"
+  bed_texture: "CB_Plus_Pro_bed_texture.svg"
+  thumbnail: "Craftbot Plus Pro_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot Plus Pro (0.8 nozzle)"
+id: "cb_plus_pro_08"
+model:
+  base_model: "CB_Plus_Pro"
+  model: "CB_Plus_Pro"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_Plus_Pro_build_plate.stl"
+  bed_texture: "CB_Plus_Pro_bed_texture.svg"
+  thumbnail: "Craftbot Plus Pro_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot XL (0.25 nozzle)"
+id: "cb_xl_025"
+model:
+  base_model: "CB_XL"
+  model: "CB_XL"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_XL_build_plate.stl"
+  bed_texture: "CB_XL_bed_texture.svg"
+  thumbnail: "Craftbot XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot XL (0.4 nozzle)"
+id: "cb_xl"
+model:
+  base_model: "CB_XL"
+  model: "CB_XL"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_XL_build_plate.stl"
+  bed_texture: "CB_XL_bed_texture.svg"
+  thumbnail: "Craftbot XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot XL (0.6 nozzle)"
+id: "cb_xl_06"
+model:
+  base_model: "CB_XL"
+  model: "CB_XL"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_XL_build_plate.stl"
+  bed_texture: "CB_XL_bed_texture.svg"
+  thumbnail: "Craftbot XL_cover.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Craftbot XL (0.8 nozzle)"
+id: "cb_xl_08"
+model:
+  base_model: "CB_XL"
+  model: "CB_XL"
+tool_count: 1
+visual:
+  bed_model: "Craftbot_XL_build_plate.stl"
+  bed_texture: "CB_XL_bed_texture.svg"
+  thumbnail: "Craftbot XL_cover.png"
+---
+kind: "tool"
+technology: "FFF"
+id: "0.25"
+name: "0.25"
+features:
+  nozzle_diameter:
+    default: 0.25
+---
+kind: "tool"
+technology: "FFF"
+id: "0.4"
+name: "0.4"
+features:
+  nozzle_diameter:
+    default: 0.4
+---
+kind: "tool"
+technology: "FFF"
+id: "0.6"
+name: "0.6"
+features:
+  nozzle_diameter:
+    default: 0.6
+---
+kind: "tool"
+technology: "FFF"
+id: "0.8"
+name: "0.8"
+features:
+  nozzle_diameter:
+    default: 0.8
+---
+kind: "sheet"
+id: "craftbot"
+name: "Craftbot Build Plate"
+type: "craftbot"
+---
+kind: "printer_config"
+id: "cb_3_025"
+name: "Craftbot 3 (0.25 nozzle)"
+printer: "cb_3_025"
+legacy_printer_model: ["CB_3"]
+tool_count: 2
+tools:
+  - tool: "0.25"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_3_04"
+name: "Craftbot 3 (0.4 nozzle)"
+printer: "cb_3"
+legacy_printer_model: ["CB_3"]
+tool_count: 2
+tools:
+  - tool: "0.4"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_3_06"
+name: "Craftbot 3 (0.6 nozzle)"
+printer: "cb_3_06"
+legacy_printer_model: ["CB_3"]
+tool_count: 2
+tools:
+  - tool: "0.6"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_3_08"
+name: "Craftbot 3 (0.8 nozzle)"
+printer: "cb_3_08"
+legacy_printer_model: ["CB_3"]
+tool_count: 2
+tools:
+  - tool: "0.8"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_025"
+name: "Craftbot Flow (0.25 nozzle)"
+printer: "cb_flow_025"
+legacy_printer_model: ["CB_Flow"]
+tool_count: 1
+tools:
+  - tool: "0.25"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_04"
+name: "Craftbot Flow (0.4 nozzle)"
+printer: "cb_flow"
+legacy_printer_model: ["CB_Flow"]
+tool_count: 1
+tools:
+  - tool: "0.4"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_06"
+name: "Craftbot Flow (0.6 nozzle)"
+printer: "cb_flow_06"
+legacy_printer_model: ["CB_Flow"]
+tool_count: 1
+tools:
+  - tool: "0.6"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_08"
+name: "Craftbot Flow (0.8 nozzle)"
+printer: "cb_flow_08"
+legacy_printer_model: ["CB_Flow"]
+tool_count: 1
+tools:
+  - tool: "0.8"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_idex_025"
+name: "Craftbot Flow IDEX (0.25 nozzle)"
+printer: "cb_flow_idex_025"
+legacy_printer_model: ["CB-Flow_IDEX"]
+tool_count: 2
+tools:
+  - tool: "0.25"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_idex_04"
+name: "Craftbot Flow IDEX (0.4 nozzle)"
+printer: "cb_flow_idex"
+legacy_printer_model: ["CB-Flow_IDEX"]
+tool_count: 2
+tools:
+  - tool: "0.4"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_idex_06"
+name: "Craftbot Flow IDEX (0.6 nozzle)"
+printer: "cb_flow_idex_06"
+legacy_printer_model: ["CB-Flow_IDEX"]
+tool_count: 2
+tools:
+  - tool: "0.6"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_idex_08"
+name: "Craftbot Flow IDEX (0.8 nozzle)"
+printer: "cb_flow_idex_08"
+legacy_printer_model: ["CB-Flow_IDEX"]
+tool_count: 2
+tools:
+  - tool: "0.8"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_idex_xl_025"
+name: "Craftbot Flow IDEX XL (0.25 nozzle)"
+printer: "cb_flow_idex_xl_025"
+legacy_printer_model: ["CB-Flow_IDEX_XL"]
+tool_count: 2
+tools:
+  - tool: "0.25"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_idex_xl_04"
+name: "Craftbot Flow IDEX XL (0.4 nozzle)"
+printer: "cb_flow_idex_xl"
+legacy_printer_model: ["CB-Flow_IDEX_XL"]
+tool_count: 2
+tools:
+  - tool: "0.4"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_idex_xl_06"
+name: "Craftbot Flow IDEX XL (0.6 nozzle)"
+printer: "cb_flow_idex_xl_06"
+legacy_printer_model: ["CB-Flow_IDEX_XL"]
+tool_count: 2
+tools:
+  - tool: "0.6"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_idex_xl_08"
+name: "Craftbot Flow IDEX XL (0.8 nozzle)"
+printer: "cb_flow_idex_xl_08"
+legacy_printer_model: ["CB-Flow_IDEX_XL"]
+tool_count: 2
+tools:
+  - tool: "0.8"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_wide_xl_025"
+name: "Craftbot Flow WIDE XL (0.25 nozzle)"
+printer: "cb_flow_wide_xl_025"
+legacy_printer_model: ["CB-Flow_WIDE_XL"]
+tool_count: 1
+tools:
+  - tool: "0.25"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_wide_xl_04"
+name: "Craftbot Flow WIDE XL (0.4 nozzle)"
+printer: "cb_flow_wide_xl"
+legacy_printer_model: ["CB-Flow_WIDE_XL"]
+tool_count: 1
+tools:
+  - tool: "0.4"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_wide_xl_06"
+name: "Craftbot Flow WIDE XL (0.6 nozzle)"
+printer: "cb_flow_wide_xl_06"
+legacy_printer_model: ["CB-Flow_WIDE_XL"]
+tool_count: 1
+tools:
+  - tool: "0.6"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_wide_xl_08"
+name: "Craftbot Flow WIDE XL (0.8 nozzle)"
+printer: "cb_flow_wide_xl_08"
+legacy_printer_model: ["CB-Flow_WIDE_XL"]
+tool_count: 1
+tools:
+  - tool: "0.8"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_xl_025"
+name: "Craftbot Flow XL (0.25 nozzle)"
+printer: "cb_flow_xl_025"
+legacy_printer_model: ["CB-Flow_XL"]
+tool_count: 1
+tools:
+  - tool: "0.25"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_xl_04"
+name: "Craftbot Flow XL (0.4 nozzle)"
+printer: "cb_flow_xl"
+legacy_printer_model: ["CB-Flow_XL"]
+tool_count: 1
+tools:
+  - tool: "0.4"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_xl_06"
+name: "Craftbot Flow XL (0.6 nozzle)"
+printer: "cb_flow_xl_06"
+legacy_printer_model: ["CB-Flow_XL"]
+tool_count: 1
+tools:
+  - tool: "0.6"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_flow_xl_08"
+name: "Craftbot Flow XL (0.8 nozzle)"
+printer: "cb_flow_xl_08"
+legacy_printer_model: ["CB-Flow_XL"]
+tool_count: 1
+tools:
+  - tool: "0.8"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_plus_pro_025"
+name: "Craftbot Plus Pro (0.25 nozzle)"
+printer: "cb_plus_pro_025"
+legacy_printer_model: ["CB_Plus_Pro"]
+tool_count: 1
+tools:
+  - tool: "0.25"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_plus_pro_04"
+name: "Craftbot Plus Pro (0.4 nozzle)"
+printer: "cb_plus_pro"
+legacy_printer_model: ["CB_Plus_Pro"]
+tool_count: 1
+tools:
+  - tool: "0.4"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_plus_pro_06"
+name: "Craftbot Plus Pro (0.6 nozzle)"
+printer: "cb_plus_pro_06"
+legacy_printer_model: ["CB_Plus_Pro"]
+tool_count: 1
+tools:
+  - tool: "0.6"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_plus_pro_08"
+name: "Craftbot Plus Pro (0.8 nozzle)"
+printer: "cb_plus_pro_08"
+legacy_printer_model: ["CB_Plus_Pro"]
+tool_count: 1
+tools:
+  - tool: "0.8"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_xl_025"
+name: "Craftbot XL (0.25 nozzle)"
+printer: "cb_xl_025"
+legacy_printer_model: ["CB_XL"]
+tool_count: 1
+tools:
+  - tool: "0.25"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_xl_04"
+name: "Craftbot XL (0.4 nozzle)"
+printer: "cb_xl"
+legacy_printer_model: ["CB_XL"]
+tool_count: 1
+tools:
+  - tool: "0.4"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_xl_06"
+name: "Craftbot XL (0.6 nozzle)"
+printer: "cb_xl_06"
+legacy_printer_model: ["CB_XL"]
+tool_count: 1
+tools:
+  - tool: "0.6"
+sheet: "craftbot"
+---
+kind: "printer_config"
+id: "cb_xl_08"
+name: "Craftbot XL (0.8 nozzle)"
+printer: "cb_xl_08"
+legacy_printer_model: ["CB_XL"]
+tool_count: 1
+tools:
+  - tool: "0.8"
+sheet: "craftbot"

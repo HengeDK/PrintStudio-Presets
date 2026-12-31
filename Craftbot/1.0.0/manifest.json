@@ -1,0 +1,106 @@
+[
+    {
+        "filename": "assets/CB-Flow_IDEX_bed_texture.svg",
+        "filehash": "40108112A086FCC42FE19450516D63E64C44F8601B3745EFCF1642AFA9F01E69"
+    },
+    {
+        "filename": "assets/CB-Flow_WIDE_XL_bed_texture.svg",
+        "filehash": "03D917757E2C85E590BAA9DCBE60D5607845E4ADFAB899C2E721E30D14F3950C"
+    },
+    {
+        "filename": "assets/CB-Flow_XL_bed_texture.svg",
+        "filehash": "F588AB125904ADA6E63AA05BE4BACB76AE38D8DAC02969BCA6B4F17F400B681F"
+    },
+    {
+        "filename": "assets/CB_3_bed_texture.svg",
+        "filehash": "4E4705039D7CE9C53A7D4517CD62AB8AF19C2C1F6B77F1C73D9CDD17292710E5"
+    },
+    {
+        "filename": "assets/CB_Flow_bed_texture.svg",
+        "filehash": "29F74E9886C60DDA5635590F88CD13D374F251CD08389E2B2B33E03456AFD956"
+    },
+    {
+        "filename": "assets/CB_Plus_Pro_bed_texture.svg",
+        "filehash": "A5119C6E582FE14F17180524E399E4B28CDF892434FA2896FDFBC4EF36C2AE11"
+    },
+    {
+        "filename": "assets/CB_XL_bed_texture.svg",
+        "filehash": "C03D98617992DEC723EC4470D41DBDABA9F4E97025789C063255C43DFBDDEB9F"
+    },
+    {
+        "filename": "assets/Craftbot 3_cover.png",
+        "filehash": "2A57EFA443898E4161F105FAF631E1E91C198C147119880C0CFB9E57D8121BC2"
+    },
+    {
+        "filename": "assets/Craftbot Flow IDEX XL_cover.png",
+        "filehash": "717359E1369B28C683CD06DC6646C4ABE4AE398DE5862CB5C0CF5011886333AC"
+    },
+    {
+        "filename": "assets/Craftbot Flow IDEX_cover.png",
+        "filehash": "DC058A08366FB8355D4BBDC51751EC872C03EE51C6FF610370673452162D0086"
+    },
+    {
+        "filename": "assets/Craftbot Flow Wide XL_cover.png",
+        "filehash": "3263DBA0859557A4549C8D6165D546E9BF897CE4CB81681B59F5AE349816BB62"
+    },
+    {
+        "filename": "assets/Craftbot Flow XL_cover.png",
+        "filehash": "0C7D0F8A0D0E2BEB9623642C4BCB031A939B3853A11B9F294176479B8DDEC2DE"
+    },
+    {
+        "filename": "assets/Craftbot Flow_cover.png",
+        "filehash": "442C6B5F3CD08BE0B34398A609EF99E8878F883A08DC042B428A7962D299F63E"
+    },
+    {
+        "filename": "assets/Craftbot Plus Pro_cover.png",
+        "filehash": "993B32B67D3ACF0A19E40047EFC77190B02C38AD5D90D564E12F1ABFD3B368D8"
+    },
+    {
+        "filename": "assets/Craftbot XL_cover.png",
+        "filehash": "07CE73DB4E90302206132D15894F242A6D7358C997BAF85D31986475E835C641"
+    },
+    {
+        "filename": "assets/Craftbot_3_build_plate.stl",
+        "filehash": "57AAD9FA181D3203BC10C09E04A99B7EB9E32BD7431F2035393281E17F762178"
+    },
+    {
+        "filename": "assets/Craftbot_Flow_build_plate.stl",
+        "filehash": "7D7629BF3B8382D9ACABBD8820BEE04EC979995AB977AF840FFE09F741974538"
+    },
+    {
+        "filename": "assets/Craftbot_Flow_IDEX_build_plate.stl",
+        "filehash": "0105ACCBDC56C3B0CF723FFBAFB7AA35CB5DF7D6E3E8BD45618402E775324D1D"
+    },
+    {
+        "filename": "assets/Craftbot_Plus_Pro_build_plate.stl",
+        "filehash": "1AAF92AADC8D1BBB4DEF4CD96E180E75F73CCAC8BF344ED33EEE3F56FB6DAD35"
+    },
+    {
+        "filename": "assets/Craftbot_XL_build_plate.stl",
+        "filehash": "A09C20A82FE1C9E1DDD50507B8626811B9457F49C049D4475298E1A57C03E90D"
+    },
+    {
+        "filename": "assets/FLOW.svg",
+        "filehash": "1E2753682ACC2C5984A3C369D4602DC52939645E6A65D3A00DA9550B1903E052"
+    },
+    {
+        "filename": "preset-filament-craftbot.yaml",
+        "filehash": "6D2CA05D3EFFEB5CD0B51CEC19EFA4C95D52F53245127A300D788E26A79467EB"
+    },
+    {
+        "filename": "preset-print-craftbot.yaml",
+        "filehash": "6E845920337EBD947CB2FFBB43215AE24359239CDDD18717E6EDDA95CA00922D"
+    },
+    {
+        "filename": "preset-printer-craftbot.yaml",
+        "filehash": "5B7978C8EE876C0AF1CAB1B17E96801E4CC98C78F4134FDC384D7EFACDB2E2BF"
+    },
+    {
+        "filename": "preset-tool-craftbot.yaml",
+        "filehash": "CCD9200CF3DA048594242A834F8BAC6EF8A17E06DD7C592BBAA20D430FBD5461"
+    },
+    {
+        "filename": "vendor.yaml",
+        "filehash": "CC745690FF15C661EBDE6DDB11A26C613BD7E7C32B63925AAB059A18F6CA8D87"
+    }
+]

@@ -1,0 +1,231 @@
+kind: "printer"
+id: "CB_3"
+name: "Craftbot 3"
+condition: "printer.model == \"CB_3\""
+values:
+  autoemit_temperature_commands: false
+  bed_shape: ["8x0", "382x0", "382x250", "8x250"]
+  before_layer_gcode: ";BEFORE_LAYER_CHANGE\nG92 E0.0\n;{layer_z}"
+  end_gcode: "G92 E1\nG1 E-1 F300\nG101 Z10 ; Lower the bed by 10 mm\nG28 X ; Home X\nG1 Y200 F{travel_speed*60} ; Move the bed away from the camera\nM104 S0 ; Turn off extruder\n{if is_extruder_used[1]}M104 T1 S0 ; Turn off right extruder{endif}\nM140 S0 ; Turn off bed\nM107 ; Turn off fan\nM84 ; Disable motors"
+  extruder_offset: ["0x0", "0x0"]
+  gcode_flavor: "marlin2"
+  machine_limits_usage: "time_estimate_only"
+  machine_max_acceleration_extruding: [4000.0]
+  machine_max_acceleration_travel: [4000.0]
+  machine_min_extruding_rate: [0.0]
+  machine_min_travel_rate: [60.0]
+  max_print_height: 250.0
+  printer_model: "CB_3"
+  printer_technology: "FFF"
+  printer_vendor: "Craftbot"
+  remaining_times: false
+  silent_mode: false
+  single_extruder_multi_material: false
+  start_gcode: ";Print Mode:normal\n;LAYER_COUNT:{total_layer_count}\nM9006 S0 ; Normal mode\nM425 S1 ; Wiper Strip enabled\nM430 Z0 F600 ; Head change ZHop settings\nM431 E4 F3000 ; Head change Exit Retract settings\nM432 E0 F3000 ; Head change Enter Retract settings\nM433 E4 F3000 ; Head change Enter Prime settings\n{if is_extruder_used[0]}M104 T0 S{first_layer_temperature[0]} ; Set left hotend temp (no wait){endif}\n{if is_extruder_used[1]}M104 T1 S{first_layer_temperature[1]} ; Set right hotend temp (no wait){endif}\nG28 ;Home\nG1 Y155 F3000;\nM190 S{first_layer_bed_temperature[initial_extruder]} ; set bed temp (wait)\n{if is_extruder_used[0]}M109 T0 S{first_layer_temperature[0]} ; set final left nozzle temp{endif}\n{if is_extruder_used[1]}M109 T1 S{first_layer_temperature[1]} ; set final right nozzle temp{endif}\nG1 E25 F100"
+  thumbnails: ["48x48/PNG", "300x300/PNG"]
+  toolchange_gcode: ";CHANGE_FILAMENT\nM107\nG92 E0\nM104 T{next_extruder} S{layer_num < 1 ? first_layer_temperature[next_extruder] : temperature[next_extruder]}\nM109 T{next_extruder} S{layer_num < 1 ? first_layer_temperature[next_extruder] : temperature[next_extruder]}\nT{next_extruder}\nG92 E0"
+  use_firmware_retraction: false
+  use_relative_e_distances: true
+---
+kind: "printer"
+id: "CB_Flow"
+name: "Craftbot Flow"
+condition: "printer.model == \"CB_Flow\""
+values:
+  autoemit_temperature_commands: false
+  bed_shape: ["6x10", "306x10", "306x210", "6x210"]
+  before_layer_gcode: ";BEFORE_LAYER_CHANGE\nG92 E0.0\n;{layer_z}"
+  end_gcode: "G92 E1\nG1 E-1 F300\nG101 Z10 ; Lower the bed by 10 mm\nG28 X ; Home X\nG1 Y200 F{travel_speed*60} ; Move the bed away from the camera\nM104 S0 ; Turn off extruder\n{if is_extruder_used[1]}M104 T1 S0 ; Turn off right extruder{endif}\nM140 S0 ; Turn off bed\nM107 ; Turn off fan\nM84 ; Disable motors"
+  extruder_offset: ["0x0"]
+  gcode_flavor: "marlin2"
+  machine_limits_usage: "time_estimate_only"
+  machine_max_acceleration_extruding: [4000.0]
+  machine_max_acceleration_travel: [4000.0]
+  machine_min_extruding_rate: [0.0]
+  machine_min_travel_rate: [60.0]
+  max_print_height: 250.0
+  printer_model: "CB_Flow"
+  printer_technology: "FFF"
+  printer_vendor: "Craftbot"
+  remaining_times: false
+  silent_mode: false
+  single_extruder_multi_material: false
+  start_gcode: ";Print Mode:normal\n;LAYER_COUNT:{total_layer_count}\nM104 T{initial_extruder} S{first_layer_temperature[initial_extruder]} ; Set hotend temp (no wait)\nG28 ;Home\nG1 Y155 F3000;\nM190 S{first_layer_bed_temperature[initial_extruder]} ; set bed temp (wait)\nM109 T{initial_extruder} S{first_layer_temperature[initial_extruder]} ; set final nozzle temp\nG1 E25 F100"
+  thumbnails: ["48x48/PNG", "300x300/PNG"]
+  toolchange_gcode: ";CHANGE_FILAMENT\nM107\nG92 E0\nT{next_extruder}\nM109 S{layer_num < 1 ? first_layer_temperature[next_extruder] : temperature[next_extruder]}\nG92 E0"
+  use_firmware_retraction: false
+  use_relative_e_distances: true
+---
+kind: "printer"
+id: "CB-Flow_IDEX"
+name: "Craftbot Flow IDEX"
+condition: "printer.model == \"CB-Flow_IDEX\""
+values:
+  autoemit_temperature_commands: false
+  bed_shape: ["18x18", "443x18", "443x268", "18x268"]
+  before_layer_gcode: ";BEFORE_LAYER_CHANGE\nG92 E0.0\n;{layer_z}"
+  end_gcode: "G92 E1\nG1 E-1 F300\nG101 Z10 ; Lower the bed by 10 mm\nG28 X ; Home X\nG1 Y200 F{travel_speed*60} ; Move the bed away from the camera\nM104 S0 ; Turn off extruder\n{if is_extruder_used[1]}M104 T1 S0 ; Turn off right extruder{endif}\nM140 S0 ; Turn off bed\nM107 ; Turn off fan\nM84 ; Disable motors"
+  extruder_offset: ["0x0", "0x0"]
+  gcode_flavor: "marlin2"
+  machine_limits_usage: "time_estimate_only"
+  machine_max_acceleration_extruding: [4000.0]
+  machine_max_acceleration_travel: [4000.0]
+  machine_min_extruding_rate: [0.0]
+  machine_min_travel_rate: [60.0]
+  max_print_height: 250.0
+  printer_model: "CB-Flow_IDEX"
+  printer_technology: "FFF"
+  printer_vendor: "Craftbot"
+  remaining_times: false
+  silent_mode: false
+  single_extruder_multi_material: false
+  start_gcode: ";Print Mode:normal\n;LAYER_COUNT:{total_layer_count}\nM9006 S0 ; Normal mode\nM425 S1 ; Wiper Strip enabled\nM430 Z0 F600 ; Head change ZHop settings\nM431 E4 F3000 ; Head change Exit Retract settings\nM432 E0 F3000 ; Head change Enter Retract settings\nM433 E4 F3000 ; Head change Enter Prime settings\n{if is_extruder_used[0]}M104 T0 S{first_layer_temperature[0]} ; Set left hotend temp (no wait){endif}\n{if is_extruder_used[1]}M104 T1 S{first_layer_temperature[1]} ; Set right hotend temp (no wait){endif}\nG28 ;Home\nG1 Y155 F3000;\nM190 S{first_layer_bed_temperature[initial_extruder]} ; set bed temp (wait)\n{if is_extruder_used[0]}M109 T0 S{first_layer_temperature[0]} ; set final left nozzle temp{endif}\n{if is_extruder_used[1]}M109 T1 S{first_layer_temperature[1]} ; set final right nozzle temp{endif}\nG1 E25 F100"
+  thumbnails: ["48x48/PNG", "300x300/PNG"]
+  toolchange_gcode: ";CHANGE_FILAMENT\nM107\nG92 E0\nM104 T{next_extruder} S{layer_num < 1 ? first_layer_temperature[next_extruder] : temperature[next_extruder]}\nM109 T{next_extruder} S{layer_num < 1 ? first_layer_temperature[next_extruder] : temperature[next_extruder]}\nT{next_extruder}\nG92 E0"
+  use_firmware_retraction: false
+  use_relative_e_distances: true
+---
+kind: "printer"
+id: "CB-Flow_IDEX_XL"
+name: "Craftbot Flow IDEX XL"
+condition: "printer.model == \"CB-Flow_IDEX_XL\""
+values:
+  autoemit_temperature_commands: false
+  bed_shape: ["18x18", "443x18", "443x268", "18x268"]
+  before_layer_gcode: ";BEFORE_LAYER_CHANGE\nG92 E0.0\n;{layer_z}"
+  end_gcode: "G92 E1\nG1 E-1 F300\nG101 Z10 ; Lower the bed by 10 mm\nG28 X ; Home X\nG1 Y200 F{travel_speed*60} ; Move the bed away from the camera\nM104 S0 ; Turn off extruder\n{if is_extruder_used[1]}M104 T1 S0 ; Turn off right extruder{endif}\nM140 S0 ; Turn off bed\nM107 ; Turn off fan\nM84 ; Disable motors"
+  extruder_offset: ["0x0", "0x0"]
+  gcode_flavor: "marlin2"
+  machine_limits_usage: "time_estimate_only"
+  machine_max_acceleration_extruding: [4000.0]
+  machine_max_acceleration_travel: [4000.0]
+  machine_min_extruding_rate: [0.0]
+  machine_min_travel_rate: [60.0]
+  max_print_height: 500.0
+  printer_model: "CB-Flow_IDEX_XL"
+  printer_technology: "FFF"
+  printer_vendor: "Craftbot"
+  remaining_times: false
+  silent_mode: false
+  single_extruder_multi_material: false
+  start_gcode: ";Print Mode:normal\n;LAYER_COUNT:{total_layer_count}\nM9006 S0 ; Normal mode\nM425 S1 ; Wiper Strip enabled\nM430 Z0 F600 ; Head change ZHop settings\nM431 E4 F3000 ; Head change Exit Retract settings\nM432 E0 F3000 ; Head change Enter Retract settings\nM433 E4 F3000 ; Head change Enter Prime settings\n{if is_extruder_used[0]}M104 T0 S{first_layer_temperature[0]} ; Set left hotend temp (no wait){endif}\n{if is_extruder_used[1]}M104 T1 S{first_layer_temperature[1]} ; Set right hotend temp (no wait){endif}\nG28 ;Home\nG1 Y155 F3000;\nM190 S{first_layer_bed_temperature[initial_extruder]} ; set bed temp (wait)\n{if is_extruder_used[0]}M109 T0 S{first_layer_temperature[0]} ; set final left nozzle temp{endif}\n{if is_extruder_used[1]}M109 T1 S{first_layer_temperature[1]} ; set final right nozzle temp{endif}\nG1 E25 F100"
+  thumbnails: ["48x48/PNG", "300x300/PNG"]
+  toolchange_gcode: ";CHANGE_FILAMENT\nM107\nG92 E0\nM104 T{next_extruder} S{layer_num < 1 ? first_layer_temperature[next_extruder] : temperature[next_extruder]}\nM109 T{next_extruder} S{layer_num < 1 ? first_layer_temperature[next_extruder] : temperature[next_extruder]}\nT{next_extruder}\nG92 E0"
+  use_firmware_retraction: false
+  use_relative_e_distances: true
+---
+kind: "printer"
+id: "CB-Flow_WIDE_XL"
+name: "Craftbot Flow WIDE XL"
+condition: "printer.model == \"CB-Flow_WIDE_XL\""
+values:
+  autoemit_temperature_commands: false
+  bed_shape: ["18x16", "443x16", "443x270", "18x270"]
+  before_layer_gcode: ";BEFORE_LAYER_CHANGE\nG92 E0.0\n;{layer_z}"
+  end_gcode: "G92 E1\nG1 E-1 F300\nG101 Z10 ; Lower the bed by 10 mm\nG28 X ; Home X\nG1 Y200 F{travel_speed*60} ; Move the bed away from the camera\nM104 S0 ; Turn off extruder\n{if is_extruder_used[1]}M104 T1 S0 ; Turn off right extruder{endif}\nM140 S0 ; Turn off bed\nM107 ; Turn off fan\nM84 ; Disable motors"
+  extruder_offset: ["0x0"]
+  gcode_flavor: "marlin2"
+  machine_limits_usage: "time_estimate_only"
+  machine_max_acceleration_extruding: [4000.0]
+  machine_max_acceleration_travel: [4000.0]
+  machine_min_extruding_rate: [0.0]
+  machine_min_travel_rate: [60.0]
+  max_print_height: 500.0
+  printer_model: "CB-Flow_WIDE_XL"
+  printer_technology: "FFF"
+  printer_vendor: "Craftbot"
+  remaining_times: false
+  silent_mode: false
+  single_extruder_multi_material: false
+  start_gcode: ";Print Mode:normal\n;LAYER_COUNT:{total_layer_count}\n{if is_extruder_used[0]}M104 T0 S{first_layer_temperature[0]} ; Set left hotend temp (no wait){endif}\n{if is_extruder_used[1]}M104 T1 S{first_layer_temperature[1]} ; Set right hotend temp (no wait){endif}\nG28 ;Home\nG1 Y155 F3000;\nM190 S{first_layer_bed_temperature[initial_extruder]} ; set bed temp (wait)\n{if is_extruder_used[0]}M109 T0 S{first_layer_temperature[0]} ; set final left nozzle temp{endif}\n{if is_extruder_used[1]}M109 T1 S{first_layer_temperature[1]} ; set final right nozzle temp{endif}\nG1 E25 F100"
+  thumbnails: ["48x48/PNG", "300x300/PNG"]
+  toolchange_gcode: ";CHANGE_FILAMENT\nM107\nG92 E0\nM104 T{next_extruder} S{layer_num < 1 ? first_layer_temperature[next_extruder] : temperature[next_extruder]}\nM109 T{next_extruder} S{layer_num < 1 ? first_layer_temperature[next_extruder] : temperature[next_extruder]}\nT{next_extruder}\nG92 E0"
+  use_firmware_retraction: false
+  use_relative_e_distances: true
+---
+kind: "printer"
+id: "CB-Flow_XL"
+name: "Craftbot Flow XL"
+condition: "printer.model == \"CB-Flow_XL\""
+values:
+  autoemit_temperature_commands: false
+  bed_shape: ["6x10", "306x10", "306x210", "6x210"]
+  before_layer_gcode: ";BEFORE_LAYER_CHANGE\nG92 E0.0\n;{layer_z}"
+  end_gcode: "G92 E1\nG1 E-1 F300\nG101 Z10 ; Lower the bed by 10 mm\nG28 X ; Home X\nG1 Y200 F{travel_speed*60} ; Move the bed away from the camera\nM104 S0 ; Turn off extruder\n{if is_extruder_used[1]}M104 T1 S0 ; Turn off right extruder{endif}\nM140 S0 ; Turn off bed\nM107 ; Turn off fan\nM84 ; Disable motors"
+  extruder_offset: ["0x0"]
+  gcode_flavor: "marlin2"
+  machine_limits_usage: "time_estimate_only"
+  machine_max_acceleration_extruding: [4000.0]
+  machine_max_acceleration_travel: [4000.0]
+  machine_min_extruding_rate: [0.0]
+  machine_min_travel_rate: [60.0]
+  max_print_height: 500.0
+  printer_model: "CB-Flow_XL"
+  printer_technology: "FFF"
+  printer_vendor: "Craftbot"
+  remaining_times: false
+  silent_mode: false
+  single_extruder_multi_material: false
+  start_gcode: ";Print Mode:normal\n;LAYER_COUNT:{total_layer_count}\nM104 T{initial_extruder} S{first_layer_temperature[initial_extruder]} ; Set hotend temp (no wait)\nG28 ;Home\nG1 Y155 F3000;\nM190 S{first_layer_bed_temperature[initial_extruder]} ; set bed temp (wait)\nM109 T{initial_extruder} S{first_layer_temperature[initial_extruder]} ; set final nozzle temp\nG1 E25 F100"
+  thumbnails: ["48x48/PNG", "300x300/PNG"]
+  toolchange_gcode: ";CHANGE_FILAMENT\nM107\nG92 E0\nT{next_extruder}\nM109 S{layer_num < 1 ? first_layer_temperature[next_extruder] : temperature[next_extruder]}\nG92 E0"
+  use_firmware_retraction: false
+  use_relative_e_distances: true
+---
+kind: "printer"
+id: "CB_Plus_Pro"
+name: "Craftbot Plus Pro"
+condition: "printer.model == \"CB_Plus_Pro\""
+values:
+  autoemit_temperature_commands: false
+  bed_shape: ["5x0", "255x0", "255x200", "5x200"]
+  before_layer_gcode: ";BEFORE_LAYER_CHANGE\nG92 E0.0\n;{layer_z}"
+  end_gcode: "G92 E1\nG1 E-1 F300\nG101 Z10 ; Lower the bed by 10 mm\nG28 X ; Home X\nG1 Y200 F{travel_speed*60} ; Move the bed away from the camera\nM104 S0 ; Turn off extruder\n{if is_extruder_used[1]}M104 T1 S0 ; Turn off right extruder{endif}\nM140 S0 ; Turn off bed\nM107 ; Turn off fan\nM84 ; Disable motors"
+  extruder_offset: ["0x0"]
+  gcode_flavor: "marlin2"
+  machine_limits_usage: "time_estimate_only"
+  machine_max_acceleration_extruding: [4000.0]
+  machine_max_acceleration_travel: [4000.0]
+  machine_min_extruding_rate: [0.0]
+  machine_min_travel_rate: [60.0]
+  max_print_height: 200.0
+  printer_model: "CB_Plus_Pro"
+  printer_technology: "FFF"
+  printer_vendor: "Craftbot"
+  remaining_times: false
+  silent_mode: false
+  single_extruder_multi_material: false
+  start_gcode: ";Print Mode:normal\n;LAYER_COUNT:{total_layer_count}\nM104 T{initial_extruder} S{first_layer_temperature[initial_extruder]} ; Set hotend temp (no wait)\nG28 ;Home\nG1 Y155 F3000;\nM190 S{first_layer_bed_temperature[initial_extruder]} ; set bed temp (wait)\nM109 T{initial_extruder} S{first_layer_temperature[initial_extruder]} ; set final nozzle temp\nG1 E25 F100"
+  thumbnails: ["48x48/PNG", "300x300/PNG"]
+  toolchange_gcode: ";CHANGE_FILAMENT\nM107\nG92 E0\nT{next_extruder}\nM109 S{layer_num < 1 ? first_layer_temperature[next_extruder] : temperature[next_extruder]}\nG92 E0"
+  use_firmware_retraction: false
+  use_relative_e_distances: true
+---
+kind: "printer"
+id: "CB_XL"
+name: "Craftbot XL"
+condition: "printer.model == \"CB_XL\""
+values:
+  autoemit_temperature_commands: false
+  bed_shape: ["13x0", "313x0", "313x200", "13x200"]
+  before_layer_gcode: ";BEFORE_LAYER_CHANGE\nG92 E0.0\n;{layer_z}"
+  end_gcode: "G92 E1\nG1 E-1 F300\nG101 Z10 ; Lower the bed by 10 mm\nG28 X ; Home X\nG1 Y200 F{travel_speed*60} ; Move the bed away from the camera\nM104 S0 ; Turn off extruder\n{if is_extruder_used[1]}M104 T1 S0 ; Turn off right extruder{endif}\nM140 S0 ; Turn off bed\nM107 ; Turn off fan\nM84 ; Disable motors"
+  extruder_offset: ["0x0"]
+  gcode_flavor: "marlin2"
+  machine_limits_usage: "time_estimate_only"
+  machine_max_acceleration_extruding: [4000.0]
+  machine_max_acceleration_travel: [4000.0]
+  machine_min_extruding_rate: [0.0]
+  machine_min_travel_rate: [60.0]
+  max_print_height: 440.0
+  printer_model: "CB_XL"
+  printer_technology: "FFF"
+  printer_vendor: "Craftbot"
+  remaining_times: false
+  silent_mode: false
+  single_extruder_multi_material: false
+  start_gcode: ";Print Mode:normal\n;LAYER_COUNT:{total_layer_count}\nM104 T{initial_extruder} S{first_layer_temperature[initial_extruder]} ; Set hotend temp (no wait)\nG28 ;Home\nG1 Y155 F3000;\nM190 S{first_layer_bed_temperature[initial_extruder]} ; set bed temp (wait)\nM109 T{initial_extruder} S{first_layer_temperature[initial_extruder]} ; set final nozzle temp\nG1 E25 F100"
+  thumbnails: ["48x48/PNG", "300x300/PNG"]
+  toolchange_gcode: ";CHANGE_FILAMENT\nM107\nG92 E0\nT{next_extruder}\nM109 S{layer_num < 1 ? first_layer_temperature[next_extruder] : temperature[next_extruder]}\nG92 E0"
+  use_firmware_retraction: false
+  use_relative_e_distances: true
