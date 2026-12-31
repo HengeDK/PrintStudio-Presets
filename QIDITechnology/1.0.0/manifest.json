@@ -1,0 +1,86 @@
+[
+    {
+        "filename": "assets/Q1 Pro.svg",
+        "filehash": "467AB37D2215A8BF2D08AA8EBB2D0AFEE5CB97FF21A121289E37907029C38C4B"
+    },
+    {
+        "filename": "assets/Q1 Pro_bed.stl",
+        "filehash": "7917D6F76A8830F5A754BBE3921425C6C07E9095237F18CF86449C27FF7CF638"
+    },
+    {
+        "filename": "assets/Q1 Pro_thumbnail.png",
+        "filehash": "8120F3D1E7C7C348324F73397EDAD1657F786203C50AE1A4265A94627618CD0C"
+    },
+    {
+        "filename": "assets/X-MAX 3.svg",
+        "filehash": "48F624103592C042A3358BB9CB4972FD4BB5D9B7F59228DAD903E40DD3631C9A"
+    },
+    {
+        "filename": "assets/X-MAX 3_bed.stl",
+        "filehash": "313618A982B4B115462DDA0A8774EA46B9166A8FA79B528F67E833C72A4425BE"
+    },
+    {
+        "filename": "assets/X-MAX 3_thumbnail.png",
+        "filehash": "02732654DFA33E63D75752D3E0D20EC9A766672C4E796E26B2AA28A30D00D9CD"
+    },
+    {
+        "filename": "assets/X-Plus 3.svg",
+        "filehash": "D22214150C20E9AB8D2D5AB2CA6D3E5498125506A477F094D3411D41B0522F9D"
+    },
+    {
+        "filename": "assets/X-Plus 3_bed.stl",
+        "filehash": "10DF8E229B9C5930FB869645F45D96516A4A2168415C73712B910D330198F451"
+    },
+    {
+        "filename": "assets/X-Plus 3_thumbnail.png",
+        "filehash": "36C0C1EEA087088ECB521ED74260ABF7EE2C9FC56A0D3FE31315158CE10EDC18"
+    },
+    {
+        "filename": "assets/X-Plus 4 + BOX_thumbnail.png",
+        "filehash": "792CDCB8F604214172D0E640423E3630BE3FAB10B11411E1BA59162BF815D21A"
+    },
+    {
+        "filename": "assets/X-Plus 4.svg",
+        "filehash": "6938036F18E6828256B91EC4D2C309834EE85A3C315FF384A7F3EB8644B82A66"
+    },
+    {
+        "filename": "assets/X-Plus 4_bed.stl",
+        "filehash": "B5E4D9212D7BA9D6C36677DF3344B979A42CF50F15458F7EEEED043B63D038E3"
+    },
+    {
+        "filename": "assets/X-Plus 4_thumbnail.png",
+        "filehash": "9FDB0563B51967C05A07ECEE3CF407884983EEDD63AD1C50666C17444F4E61BE"
+    },
+    {
+        "filename": "assets/X-smart 3.svg",
+        "filehash": "DA383A3689A9DCF7B645A097BDACF292C70256840F2B34C6DCB07991FDAD393B"
+    },
+    {
+        "filename": "assets/X-smart 3_bed.stl",
+        "filehash": "9876601B502A04377BD8217E306FA14D7D7AC7120CD1B289F93E905F899CB849"
+    },
+    {
+        "filename": "assets/X-smart 3_thumbnail.png",
+        "filehash": "E165ECCD659A9EEB8EA6373B91BC015EDF0D33E22D9CBC539695D46F936272A8"
+    },
+    {
+        "filename": "preset-filament-qidi.yaml",
+        "filehash": "A2987BA7F46926997457BCE9C40ECEC710DBDCC5B7FB8E7D66D46236D6786798"
+    },
+    {
+        "filename": "preset-print-qidi.yaml",
+        "filehash": "95F3B54AFA35B720A1EF6208371E67CB0CC149699A8E57AB9E2130422A9CE42F"
+    },
+    {
+        "filename": "preset-printer-qidi.yaml",
+        "filehash": "F6218A1D52EDC56D7DDB474602C7B3BC831E3395421501299091C8E854144AF0"
+    },
+    {
+        "filename": "preset-tool-qidi.yaml",
+        "filehash": "2850F892FF888D2E14613EEEB124942573A22D11655EAA49AA80C3973C195D91"
+    },
+    {
+        "filename": "vendor.yaml",
+        "filehash": "85BD67B0BAFE3757724DAFF25DC264834F3D6C23DF0CED3A968EABF43AAEB5AA"
+    }
+]

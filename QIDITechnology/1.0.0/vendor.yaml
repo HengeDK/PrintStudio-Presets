@@ -1,0 +1,612 @@
+kind: "vendor"
+id: "QIDITechnology"
+name: "QIDITechnology"
+version: "1.0.0"
+features:
+  printer:
+    multi_extruder:
+      default: false
+  tool:
+    nozzle_diameter:
+      default: 0.4
+---
+kind: "printer"
+technology: "FFF"
+name: "X-Plus 4 (0.2 nozzle)"
+id: "x_plus_4_02"
+model:
+  base_model: "X-Plus 4"
+  model: "X-Plus 4"
+tool_count: 1
+visual:
+  bed_model: "X-Plus 4_bed.stl"
+  bed_texture: "X-Plus 4.svg"
+  thumbnail: "X-Plus 4_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-Plus 4 (0.4 nozzle)"
+id: "x_plus_4"
+model:
+  base_model: "X-Plus 4"
+  model: "X-Plus 4"
+tool_count: 1
+visual:
+  bed_model: "X-Plus 4_bed.stl"
+  bed_texture: "X-Plus 4.svg"
+  thumbnail: "X-Plus 4_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-Plus 4 (0.6 nozzle)"
+id: "x_plus_4_06"
+model:
+  base_model: "X-Plus 4"
+  model: "X-Plus 4"
+tool_count: 1
+visual:
+  bed_model: "X-Plus 4_bed.stl"
+  bed_texture: "X-Plus 4.svg"
+  thumbnail: "X-Plus 4_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-Plus 4 (0.8 nozzle)"
+id: "x_plus_4_08"
+model:
+  base_model: "X-Plus 4"
+  model: "X-Plus 4"
+tool_count: 1
+visual:
+  bed_model: "X-Plus 4_bed.stl"
+  bed_texture: "X-Plus 4.svg"
+  thumbnail: "X-Plus 4_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-Plus 4 + BOX (0.2 nozzle)"
+id: "x_plus_4_box_02"
+model:
+  base_model: "X-Plus 4 + BOX"
+  model: "X-Plus 4 + BOX"
+tool_count: 4
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "X-Plus 4_bed.stl"
+  bed_texture: "X-Plus 4.svg"
+  thumbnail: "X-Plus 4 + BOX_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-Plus 4 + BOX (0.4 nozzle)"
+id: "x_plus_4_box"
+model:
+  base_model: "X-Plus 4 + BOX"
+  model: "X-Plus 4 + BOX"
+tool_count: 4
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "X-Plus 4_bed.stl"
+  bed_texture: "X-Plus 4.svg"
+  thumbnail: "X-Plus 4 + BOX_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-Plus 4 + BOX (0.6 nozzle)"
+id: "x_plus_4_box_06"
+model:
+  base_model: "X-Plus 4 + BOX"
+  model: "X-Plus 4 + BOX"
+tool_count: 4
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "X-Plus 4_bed.stl"
+  bed_texture: "X-Plus 4.svg"
+  thumbnail: "X-Plus 4 + BOX_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-Plus 4 + BOX (0.8 nozzle)"
+id: "x_plus_4_box_08"
+model:
+  base_model: "X-Plus 4 + BOX"
+  model: "X-Plus 4 + BOX"
+tool_count: 4
+features:
+  multi_extruder:
+    default: true
+visual:
+  bed_model: "X-Plus 4_bed.stl"
+  bed_texture: "X-Plus 4.svg"
+  thumbnail: "X-Plus 4 + BOX_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Q1 Pro (0.2 nozzle)"
+id: "q1_pro_02"
+model:
+  base_model: "Q1 Pro"
+  model: "Q1 Pro"
+tool_count: 1
+visual:
+  bed_model: "Q1 Pro_bed.stl"
+  bed_texture: "Q1 Pro.svg"
+  thumbnail: "Q1 Pro_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Q1 Pro (0.4 nozzle)"
+id: "q1_pro"
+model:
+  base_model: "Q1 Pro"
+  model: "Q1 Pro"
+tool_count: 1
+visual:
+  bed_model: "Q1 Pro_bed.stl"
+  bed_texture: "Q1 Pro.svg"
+  thumbnail: "Q1 Pro_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Q1 Pro (0.6 nozzle)"
+id: "q1_pro_06"
+model:
+  base_model: "Q1 Pro"
+  model: "Q1 Pro"
+tool_count: 1
+visual:
+  bed_model: "Q1 Pro_bed.stl"
+  bed_texture: "Q1 Pro.svg"
+  thumbnail: "Q1 Pro_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "Q1 Pro (0.8 nozzle)"
+id: "q1_pro_08"
+model:
+  base_model: "Q1 Pro"
+  model: "Q1 Pro"
+tool_count: 1
+visual:
+  bed_model: "Q1 Pro_bed.stl"
+  bed_texture: "Q1 Pro.svg"
+  thumbnail: "Q1 Pro_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-MAX 3 (0.2 nozzle)"
+id: "x_max_3_02"
+model:
+  base_model: "X-MAX 3"
+  model: "X-MAX 3"
+tool_count: 1
+visual:
+  bed_model: "X-MAX 3_bed.stl"
+  bed_texture: "X-MAX 3.svg"
+  thumbnail: "X-MAX 3_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-MAX 3 (0.4 nozzle)"
+id: "x_max_3"
+model:
+  base_model: "X-MAX 3"
+  model: "X-MAX 3"
+tool_count: 1
+visual:
+  bed_model: "X-MAX 3_bed.stl"
+  bed_texture: "X-MAX 3.svg"
+  thumbnail: "X-MAX 3_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-MAX 3 (0.6 nozzle)"
+id: "x_max_3_06"
+model:
+  base_model: "X-MAX 3"
+  model: "X-MAX 3"
+tool_count: 1
+visual:
+  bed_model: "X-MAX 3_bed.stl"
+  bed_texture: "X-MAX 3.svg"
+  thumbnail: "X-MAX 3_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-MAX 3 (0.8 nozzle)"
+id: "x_max_3_08"
+model:
+  base_model: "X-MAX 3"
+  model: "X-MAX 3"
+tool_count: 1
+visual:
+  bed_model: "X-MAX 3_bed.stl"
+  bed_texture: "X-MAX 3.svg"
+  thumbnail: "X-MAX 3_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-Plus 3 (0.2 nozzle)"
+id: "x_plus_3_02"
+model:
+  base_model: "X-Plus 3"
+  model: "X-Plus 3"
+tool_count: 1
+visual:
+  bed_model: "X-Plus 3_bed.stl"
+  bed_texture: "X-Plus 3.svg"
+  thumbnail: "X-Plus 3_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-Plus 3 (0.4 nozzle)"
+id: "x_plus_3"
+model:
+  base_model: "X-Plus 3"
+  model: "X-Plus 3"
+tool_count: 1
+visual:
+  bed_model: "X-Plus 3_bed.stl"
+  bed_texture: "X-Plus 3.svg"
+  thumbnail: "X-Plus 3_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-Plus 3 (0.6 nozzle)"
+id: "x_plus_3_06"
+model:
+  base_model: "X-Plus 3"
+  model: "X-Plus 3"
+tool_count: 1
+visual:
+  bed_model: "X-Plus 3_bed.stl"
+  bed_texture: "X-Plus 3.svg"
+  thumbnail: "X-Plus 3_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-Plus 3 (0.8 nozzle)"
+id: "x_plus_3_08"
+model:
+  base_model: "X-Plus 3"
+  model: "X-Plus 3"
+tool_count: 1
+visual:
+  bed_model: "X-Plus 3_bed.stl"
+  bed_texture: "X-Plus 3.svg"
+  thumbnail: "X-Plus 3_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-smart 3 (0.2 nozzle)"
+id: "x_smart_3_02"
+model:
+  base_model: "X-smart 3"
+  model: "X-smart 3"
+tool_count: 1
+visual:
+  bed_model: "X-smart 3_bed.stl"
+  bed_texture: "X-smart 3.svg"
+  thumbnail: "X-smart 3_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-smart 3 (0.4 nozzle)"
+id: "x_smart_3"
+model:
+  base_model: "X-smart 3"
+  model: "X-smart 3"
+tool_count: 1
+visual:
+  bed_model: "X-smart 3_bed.stl"
+  bed_texture: "X-smart 3.svg"
+  thumbnail: "X-smart 3_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-smart 3 (0.6 nozzle)"
+id: "x_smart_3_06"
+model:
+  base_model: "X-smart 3"
+  model: "X-smart 3"
+tool_count: 1
+visual:
+  bed_model: "X-smart 3_bed.stl"
+  bed_texture: "X-smart 3.svg"
+  thumbnail: "X-smart 3_thumbnail.png"
+---
+kind: "printer"
+technology: "FFF"
+name: "X-smart 3 (0.8 nozzle)"
+id: "x_smart_3_08"
+model:
+  base_model: "X-smart 3"
+  model: "X-smart 3"
+tool_count: 1
+visual:
+  bed_model: "X-smart 3_bed.stl"
+  bed_texture: "X-smart 3.svg"
+  thumbnail: "X-smart 3_thumbnail.png"
+---
+kind: "tool"
+technology: "FFF"
+id: "0.2"
+name: "0.2"
+features:
+  nozzle_diameter:
+    default: 0.2
+---
+kind: "tool"
+technology: "FFF"
+id: "0.4"
+name: "0.4"
+features:
+  nozzle_diameter:
+    default: 0.4
+---
+kind: "tool"
+technology: "FFF"
+id: "0.6"
+name: "0.6"
+features:
+  nozzle_diameter:
+    default: 0.6
+---
+kind: "tool"
+technology: "FFF"
+id: "0.8"
+name: "0.8"
+features:
+  nozzle_diameter:
+    default: 0.8
+---
+kind: "sheet"
+id: "qidi"
+name: "QIDI Build Plate"
+type: "qidi"
+---
+kind: "printer_config"
+id: "x_plus_4_02"
+name: "X-Plus 4 (0.2 nozzle)"
+printer: "x_plus_4_02"
+legacy_printer_model: ["X-Plus 4"]
+tool_count: 1
+tools:
+  - tool: "0.2"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_plus_4_04"
+name: "X-Plus 4 (0.4 nozzle)"
+printer: "x_plus_4"
+legacy_printer_model: ["X-Plus 4"]
+tool_count: 1
+tools:
+  - tool: "0.4"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_plus_4_06"
+name: "X-Plus 4 (0.6 nozzle)"
+printer: "x_plus_4_06"
+legacy_printer_model: ["X-Plus 4"]
+tool_count: 1
+tools:
+  - tool: "0.6"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_plus_4_08"
+name: "X-Plus 4 (0.8 nozzle)"
+printer: "x_plus_4_08"
+legacy_printer_model: ["X-Plus 4"]
+tool_count: 1
+tools:
+  - tool: "0.8"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_plus_4_box_02"
+name: "X-Plus 4 + BOX (0.2 nozzle)"
+printer: "x_plus_4_box_02"
+legacy_printer_model: ["X-Plus 4 + BOX"]
+tool_count: 4
+tools:
+  - tool: "0.2"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_plus_4_box_04"
+name: "X-Plus 4 + BOX (0.4 nozzle)"
+printer: "x_plus_4_box"
+legacy_printer_model: ["X-Plus 4 + BOX"]
+tool_count: 4
+tools:
+  - tool: "0.4"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_plus_4_box_06"
+name: "X-Plus 4 + BOX (0.6 nozzle)"
+printer: "x_plus_4_box_06"
+legacy_printer_model: ["X-Plus 4 + BOX"]
+tool_count: 4
+tools:
+  - tool: "0.6"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_plus_4_box_08"
+name: "X-Plus 4 + BOX (0.8 nozzle)"
+printer: "x_plus_4_box_08"
+legacy_printer_model: ["X-Plus 4 + BOX"]
+tool_count: 4
+tools:
+  - tool: "0.8"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "q1_pro_02"
+name: "Q1 Pro (0.2 nozzle)"
+printer: "q1_pro_02"
+legacy_printer_model: ["Q1 Pro"]
+tool_count: 1
+tools:
+  - tool: "0.2"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "q1_pro_04"
+name: "Q1 Pro (0.4 nozzle)"
+printer: "q1_pro"
+legacy_printer_model: ["Q1 Pro"]
+tool_count: 1
+tools:
+  - tool: "0.4"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "q1_pro_06"
+name: "Q1 Pro (0.6 nozzle)"
+printer: "q1_pro_06"
+legacy_printer_model: ["Q1 Pro"]
+tool_count: 1
+tools:
+  - tool: "0.6"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "q1_pro_08"
+name: "Q1 Pro (0.8 nozzle)"
+printer: "q1_pro_08"
+legacy_printer_model: ["Q1 Pro"]
+tool_count: 1
+tools:
+  - tool: "0.8"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_max_3_02"
+name: "X-MAX 3 (0.2 nozzle)"
+printer: "x_max_3_02"
+legacy_printer_model: ["X-MAX 3"]
+tool_count: 1
+tools:
+  - tool: "0.2"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_max_3_04"
+name: "X-MAX 3 (0.4 nozzle)"
+printer: "x_max_3"
+legacy_printer_model: ["X-MAX 3"]
+tool_count: 1
+tools:
+  - tool: "0.4"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_max_3_06"
+name: "X-MAX 3 (0.6 nozzle)"
+printer: "x_max_3_06"
+legacy_printer_model: ["X-MAX 3"]
+tool_count: 1
+tools:
+  - tool: "0.6"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_max_3_08"
+name: "X-MAX 3 (0.8 nozzle)"
+printer: "x_max_3_08"
+legacy_printer_model: ["X-MAX 3"]
+tool_count: 1
+tools:
+  - tool: "0.8"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_plus_3_02"
+name: "X-Plus 3 (0.2 nozzle)"
+printer: "x_plus_3_02"
+legacy_printer_model: ["X-Plus 3"]
+tool_count: 1
+tools:
+  - tool: "0.2"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_plus_3_04"
+name: "X-Plus 3 (0.4 nozzle)"
+printer: "x_plus_3"
+legacy_printer_model: ["X-Plus 3"]
+tool_count: 1
+tools:
+  - tool: "0.4"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_plus_3_06"
+name: "X-Plus 3 (0.6 nozzle)"
+printer: "x_plus_3_06"
+legacy_printer_model: ["X-Plus 3"]
+tool_count: 1
+tools:
+  - tool: "0.6"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_plus_3_08"
+name: "X-Plus 3 (0.8 nozzle)"
+printer: "x_plus_3_08"
+legacy_printer_model: ["X-Plus 3"]
+tool_count: 1
+tools:
+  - tool: "0.8"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_smart_3_02"
+name: "X-smart 3 (0.2 nozzle)"
+printer: "x_smart_3_02"
+legacy_printer_model: ["X-smart 3"]
+tool_count: 1
+tools:
+  - tool: "0.2"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_smart_3_04"
+name: "X-smart 3 (0.4 nozzle)"
+printer: "x_smart_3"
+legacy_printer_model: ["X-smart 3"]
+tool_count: 1
+tools:
+  - tool: "0.4"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_smart_3_06"
+name: "X-smart 3 (0.6 nozzle)"
+printer: "x_smart_3_06"
+legacy_printer_model: ["X-smart 3"]
+tool_count: 1
+tools:
+  - tool: "0.6"
+sheet: "qidi"
+---
+kind: "printer_config"
+id: "x_smart_3_08"
+name: "X-smart 3 (0.8 nozzle)"
+printer: "x_smart_3_08"
+legacy_printer_model: ["X-smart 3"]
+tool_count: 1
+tools:
+  - tool: "0.8"
+sheet: "qidi"

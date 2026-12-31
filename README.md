@@ -77,11 +77,28 @@ raw.githubusercontent.com.
   textures and cover images are copied from `E:\SuperSlicer-3x\resources\profiles\Craftbot`.
   Craftbot printers use the Craftbot FlowAdmin print host (username/password, upload to
   `/remoteupload`, optional `/remotestartprint`) and Craftbot firmware G-code fixes.
+- **QIDITechnology 1.0.0** - 6 printer models (Q1 Pro, X-MAX 3, X-Plus 3, X-Plus 4,
+  X-Plus 4 + BOX, X-smart 3), 24 printer configurations (0.2/0.4/0.6/0.8 nozzles),
+  78 print presets, 4 tool_print presets (for the four-tool X-Plus 4 + BOX) and 414 filament
+  presets, converted from `E:\SuperSlicer-3x\resources\profiles\QIDITechnology.ini`
+  (SuperSlicer 3x SuperSlicer-format INI) with `tools/import_qidi.py`. Bed models (aligned so
+  their top sits 0.08 mm below Z=0, keeping PrintStudio's textured plate visible), SVG bed
+  textures and cover thumbnails are copied from
+  `E:\SuperSlicer-3x\resources\profiles\QIDITechnology`. A few `Generic PP @<printer> <nozzle>`
+  filament presets lack a compatibility condition in the INI; the importer derives it from
+  their name suffix so they only appear for the matching printer and nozzle.
 - Bed models, bed textures and thumbnails are taken from
   `E:\PrusaSlicer-makerworld\resources\profiles\Snapmaker` and the PrintStudio_Super
   `Snapmaker` folder (U1). The U1 bed STL is translated -0.08 mm in Z so its top surface
   stays below PrintStudio 3's textured plate quad; otherwise the solid U1 plate hides the
   "snapmaker" bed texture from above and the name only shows on the underside.
+
+### Re-running the QIDI conversion
+
+```powershell
+C:\Python313\python.exe tools\import_qidi.py --verbose
+C:\Python313\python.exe tools\build_repo.py
+```
 
 ### Re-running the Craftbot conversion
 

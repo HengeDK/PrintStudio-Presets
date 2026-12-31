@@ -1,0 +1,99 @@
+kind: "tool_print"
+id: "X-Plus 4 + BOX (0.2 nozzle) tool"
+name: "X-Plus 4 + BOX (0.2 nozzle) tool"
+condition: "printer.model == \"X-Plus 4 + BOX\" and tool.nozzle_diameter == 0.2"
+values:
+  deretract_speed: 0.0
+  max_layer_height: 0.14
+  min_layer_height: 0.04
+  retract_before_travel: 1.0
+  retract_before_wipe: "0%"
+  retract_layer_change: true
+  retract_length: 0.4
+  retract_length_toolchange: 0.0
+  retract_lift: 0.4
+  retract_lift_above: 0.0
+  retract_lift_below: 279.0
+  retract_restart_extra: 0.0
+  retract_restart_extra_toolchange: 0.0
+  retract_speed: 30.0
+  travel_lift_before_obstacle: false
+  travel_max_lift: 0.4
+  travel_ramping_lift: true
+  travel_slope: 3.0
+  wipe: true
+---
+kind: "tool_print"
+id: "X-Plus 4 + BOX (0.4 nozzle) tool"
+name: "X-Plus 4 + BOX (0.4 nozzle) tool"
+condition: "printer.model == \"X-Plus 4 + BOX\" and tool.nozzle_diameter == 0.4"
+values:
+  deretract_speed: 0.0
+  max_layer_height: 0.28
+  min_layer_height: 0.08
+  retract_before_travel: 1.0
+  retract_before_wipe: "0%"
+  retract_layer_change: true
+  retract_length: 0.8
+  retract_length_toolchange: 0.0
+  retract_lift: 0.4
+  retract_lift_above: 0.0
+  retract_lift_below: 279.0
+  retract_restart_extra: 0.0
+  retract_restart_extra_toolchange: 0.0
+  retract_speed: 30.0
+  travel_lift_before_obstacle: false
+  travel_max_lift: 0.4
+  travel_ramping_lift: true
+  travel_slope: 3.0
+  wipe: true
+---
+kind: "tool_print"
+id: "X-Plus 4 + BOX (0.6 nozzle) tool"
+name: "X-Plus 4 + BOX (0.6 nozzle) tool"
+condition: "printer.model == \"X-Plus 4 + BOX\" and tool.nozzle_diameter == 0.6"
+values:
+  deretract_speed: 0.0
+  max_layer_height: 0.42
+  min_layer_height: 0.12
+  retract_before_travel: 3.0
+  retract_before_wipe: "0%"
+  retract_layer_change: true
+  retract_length: 1.4
+  retract_length_toolchange: 0.0
+  retract_lift: 0.4
+  retract_lift_above: 0.0
+  retract_lift_below: 279.0
+  retract_restart_extra: 0.0
+  retract_restart_extra_toolchange: 0.0
+  retract_speed: 30.0
+  travel_lift_before_obstacle: false
+  travel_max_lift: 0.4
+  travel_ramping_lift: true
+  travel_slope: 3.0
+  wipe: true
+---
+kind: "tool_print"
+id: "X-Plus 4 + BOX (0.8 nozzle) tool"
+name: "X-Plus 4 + BOX (0.8 nozzle) tool"
+condition: "printer.model == \"X-Plus 4 + BOX\" and tool.nozzle_diameter == 0.8"
+values:
+  deretract_speed: 0.0
+  max_layer_height: 0.56
+  min_layer_height: 0.16
+  retract_before_travel: 1.0
+  retract_before_wipe: "0%"
+  retract_layer_change: true
+  retract_length: 3.0
+  retract_length_toolchange: 0.0
+  retract_lift: 0.4
+  retract_lift_above: 0.0
+  retract_lift_below: 279.0
+  retract_restart_extra: 0.0
+  retract_restart_extra_toolchange: 0.0
+  retract_speed: 30.0
+  travel_lift_before_obstacle: false
+  travel_max_lift: 0.4
+  travel_ramping_lift: true
+  travel_slope: 3.0
+  wipe: true
